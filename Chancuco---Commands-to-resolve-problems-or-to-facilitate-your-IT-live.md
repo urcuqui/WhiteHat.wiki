@@ -1,5 +1,5 @@
 # Linux
-## Configure a IP to out Internet
+## Get information about the system
 the next command gets the information about the SO 
 ```
 cat /proc/version
