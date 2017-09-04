@@ -1,5 +1,5 @@
 # Linux
-## Get information about the system
+## how to get information about the system
 the next command gets the information about the SO 
 ```
 cat /proc/version
