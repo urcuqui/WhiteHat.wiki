@@ -1,5 +1,9 @@
 # Linux
-
+## Configure a IP to out Internet
+the next command gets the information about the SO 
+```
+cat /proc/version
+```
 ## How create your own commands with alias
 
 The idea is to edit the next file when the program that you would like to use, in my case is "pico". 
@@ -11,4 +15,13 @@ you need to add on the final text the alias plus the command that you want to us
 finally, execute the next line 
 ```
 . ~/.bashrc
+```
+## Configure a IP to out Internet
+The idea is to configure the next "interfaces" with the parameters to out internet 
+```
+sudo pico /etc/network/interfaces 
+```
+Next, it restarts the interfaces in the SO
+```
+sudo /etc/init.d/networking restart
 ```
