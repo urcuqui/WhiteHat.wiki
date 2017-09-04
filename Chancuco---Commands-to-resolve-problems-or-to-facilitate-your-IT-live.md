@@ -25,3 +25,7 @@ Next, it restarts the interfaces in the SO
 ```
 sudo /etc/init.d/networking restart
 ```
+How do I verify if the interface are reachable
+```
+ip neigh show
+```
