@@ -4,6 +4,10 @@ the next command gets the information about the SO
 ```
 cat /proc/version
 ```
+it finds a file with its name 
+```
+find / -name nombre
+```
 ## How create your own commands with alias
 
 The idea is to edit the next file when the program that you would like to use, in my case is "pico". 
