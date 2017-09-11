@@ -33,3 +33,7 @@ How do I verify if the interface are reachable
 ```
 ip neigh show
 ```
+Erase the information in a file text
+```
+truncate logfile --size 0
+```
