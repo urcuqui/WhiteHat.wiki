@@ -1,5 +1,17 @@
-# Linux
-## how to get information about the system
+# Tools to windows and linux, commands and other thinks
+
+
+**Table of Contents**
+
+[Linux](#Linux)
+| [Windows](#Windows)
+
+
+---
+
+## Linux
+
+### how to get information about the system
 the next command gets the information about the SO 
 ```
 cat /proc/version
@@ -8,7 +20,7 @@ it finds a file with its name
 ```
 find / -name nombre
 ```
-## How create your own commands with alias
+### How create your own commands with alias
 
 The idea is to edit the next file when the program that you would like to use, in my case is "pico". 
 ```
@@ -20,7 +32,7 @@ finally, execute the next line
 ```
 . ~/.bashrc
 ```
-## Configure a IP to out Internet
+### Configure a IP to out Internet
 The idea is to configure the next "interfaces" with the parameters to out internet 
 ```
 sudo pico /etc/network/interfaces 
@@ -37,3 +49,4 @@ Erase the information in a file text
 ```
 truncate logfile --size 0
 ```
+## Windows
