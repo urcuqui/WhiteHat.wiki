@@ -3,8 +3,8 @@
 
 **Table of Contents**
 
-[Linux](#Linux)
-| [Windows](#Windows)
+[Linux](#linux)
+| [Windows](#windows)
 
 
 ---
@@ -50,3 +50,13 @@ Erase the information in a file text
 truncate logfile --size 0
 ```
 ## Windows
+
+### How kill a process running in windows 
+
+You can use netstat, with that insert the next code in order to list the process sorted by port 
+
+`netstat -ano | findstr :8080`
+
+with the selected process to kill, code the next line 
+
+`taskkill /PID typeID /F`
