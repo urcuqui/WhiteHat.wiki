@@ -64,5 +64,6 @@ with the selected process to kill, code the next line
 ## GitHub
 
 How know the list of repository associated to the .git.
+
 `git remote -v`
 
