@@ -5,7 +5,7 @@
 
 [Linux](#linux)
 | [Windows](#windows)
-
+| [Github](#github)
 
 ---
 
@@ -60,3 +60,9 @@ You can use netstat, with that insert the next code in order to list the process
 with the selected process to kill, code the next line 
 
 `taskkill /PID typeID /F`
+
+## GitHub
+
+How know the list of repository associated to the .git.
+`git remote -v
+
