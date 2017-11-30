@@ -57,7 +57,7 @@ You can use netstat, with that insert the next code in order to list the process
 
 `netstat -ano | findstr :8080`
 
-with the selected process to kill, code the next line 
+with the selected process to kill, write the next line 
 
 `taskkill /PID typeID /F`
 
