@@ -78,3 +78,7 @@ next, update your local repository from the external changes.
 If you need to change the local email registered, write the next command.
 
 `git config --global user.email "you@example.com"`
+
+## PostGreSQL
+> \list or \l: list all databases
+> \dt: list all tables in the current database
