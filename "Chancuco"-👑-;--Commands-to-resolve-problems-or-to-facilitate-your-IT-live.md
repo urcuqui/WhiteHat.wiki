@@ -67,3 +67,14 @@ How know the list of repository associated to the .git.
 
 `git remote -v`
 
+Sometimes, it is necessary to save some local changes and update from the master repository in GitHub without to lose the job done, so, it is important first to commit the files that you need to save from the updating process. 
+
+`git commit [some files]`
+
+next, update your local repository from the external changes. 
+
+`git pull origin master`
+
+If you need to change the local email registered, write the next command.
+
+`git config --global user.email "you@example.com"`
