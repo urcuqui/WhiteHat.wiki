@@ -49,6 +49,11 @@ Erase the information in a file text
 ```
 truncate logfile --size 0
 ```
+Generally commands... erase, move and copy files.
+
+`cp -a /source/. /dest/`
+`rm -r [folder]/*`
+
 ## Windows
 
 ### How kill a process running in windows 
