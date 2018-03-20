@@ -87,9 +87,11 @@ If you need to change the local email registered, write the next command.
 `git config --global user.email "you@example.com"`
 
 ## PostGreSQL
-
->\list or \l: list all databases`
->dt: list all tables in the current database`
+list all databases
+>\list or \l
+list all tables in the current database`
+>dt
+connect to a databse 
 >\connect database_name
 
 if you want to delete all the tables in the same squema, so write the next code:
