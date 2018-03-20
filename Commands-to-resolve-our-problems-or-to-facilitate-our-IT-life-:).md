@@ -6,7 +6,7 @@
 [Linux](#linux)
 | [Windows](#windows)
 | [Github](#github)
-| [PostGreSQL] (#postgresql)
+| [PostGreSQL](#postgresql)
 | [Docker](#docker)
 
 ---
