@@ -110,3 +110,7 @@ list the docker containers
 stop one container with its ID
 
 > docker stop container_id
+
+get the docker container shell 
+
+>sudo docker exec -i -t docker-id /bin/bash
