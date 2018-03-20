@@ -6,6 +6,8 @@
 [Linux](#linux)
 | [Windows](#windows)
 | [Github](#github)
+| [PostGreSQL] (#postgresql)
+| [Docker](#docker)
 
 ---
 
@@ -97,3 +99,14 @@ if you want to delete all the tables in the same squema, so write the next code:
 To create a new schema:
 
 `CREATE SCHEMA public;`
+
+
+## Docker
+
+list the docker containers 
+
+> docker ps
+
+stop one container with its ID
+
+> docker stop container_id
