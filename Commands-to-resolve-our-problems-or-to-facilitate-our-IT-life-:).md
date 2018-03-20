@@ -88,9 +88,9 @@ If you need to change the local email registered, write the next command.
 
 ## PostGreSQL
 
-`\list or \l: list all databases`
-`\dt: list all tables in the current database`
-`\connect database_name`
+>\list or \l: list all databases`
+>dt: list all tables in the current database`
+>\connect database_name
 
 if you want to delete all the tables in the same squema, so write the next code:
 
