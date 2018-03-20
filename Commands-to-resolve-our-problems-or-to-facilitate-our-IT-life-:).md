@@ -89,7 +89,7 @@ If you need to change the local email registered, write the next command.
 ## PostGreSQL
 list all databases
 > \list or \l
-list all tables in the current database`
+list all tables in the current database
 > dt
 connect to a databse 
 > \connect database_name
