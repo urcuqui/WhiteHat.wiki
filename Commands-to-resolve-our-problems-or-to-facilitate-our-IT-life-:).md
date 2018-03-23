@@ -105,7 +105,9 @@ if you want to delete all the tables in the same squema, so write the next code:
 To create a new schema:
 
 `CREATE SCHEMA public;`
+see the view form
 
+`\d view `
 
 ## Docker
 
