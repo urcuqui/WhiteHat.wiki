@@ -87,28 +87,30 @@ If you need to change the local email registered, write the next command.
 `git config --global user.email "you@example.com"`
 
 ## PostGreSQL
+
 list all databases
 > \list or \l 
 list all tables in the current database
 > dt 
+
 connect to a databse 
-> \connect database_name`
+> \connect database_name
 
 execute a sql file in the posgrest environment
 
-` psql -f thefile.sql targetdatabase `
+> psql -f thefile.sql targetdatabase 
 
 if you want to delete all the tables in the same squema, so write the next code:
 
-`DROP SCHEMA public CASCADE;`
+> DROP SCHEMA public CASCADE;
 
 To create a new schema:
 
-`CREATE SCHEMA public;`
+> CREATE SCHEMA public;
 
 see the view form
 
->\d view 
+> \d view 
 
 ## Docker
 
