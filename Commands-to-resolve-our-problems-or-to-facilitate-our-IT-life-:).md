@@ -108,6 +108,10 @@ To create a new schema:
 
 > CREATE SCHEMA public;
 
+if you want to know the postgresql version installed in your environment
+ 
+> SELECT version(); 
+
 see the view form
 
 > \d view 
