@@ -85,7 +85,7 @@ http://2.bp.blogspot.com/-YBOoI8Mos2I/TjGze6He5QI/AAAAAAAAAA0/I71qhwi86jc/s1600/
 **_Topología en Estrella_**
 Los nodos son conectados a través de un componente central llamado _**concentrador**_ (este elemento también hace como conmutador, conocido también como _**Switch**_). Para este tipo, todos los recursos enviados desde el emisor deben pasar por el concentrador y luego serán transmitidos al destino. La principal desventaja de esta topología es que si el concentrador falla o se congestiona entonces cae completamente la red, además, la cantidad de nodos conectados depende de cuánto este soporta.
 
-![alt text](https://upload.wikimedia.org/wikipedia/commons/5/53/Netzwerktopologie_Stern.png, "Topología en estrella")
+![alt text](https://sites.google.com/site/telecomunicacionaa/_/rsrc/1468867220356/topologia-de-estrella/Estrella.png?height=195&width=200, "Topología en estrella")
 
 
 
