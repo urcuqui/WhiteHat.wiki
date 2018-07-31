@@ -70,13 +70,37 @@ Dependiendo de la topología de red así será la forma de determinar su configu
 2. 	**_Subred_** de comunicaciones: su función es interconectar los hosts y transportar información entre ellos.  
 
 Existen tres topologías base, estas son:
++ _**Bus**_
++ _**Estrella**_
++ _**Anillo**_
+
+**_Topología en Bus_**
+
+Es el método más sencillo y consiste de un solo cable llamado línea principal (o segmento principal) que conecta a todos los nodos a un solo canal de comunicación. Es usualmente utilizado en LAN y es muy difícil de detectar una falla en uno de los nodos.
+
+![alt text](http://2.bp.blogspot.com/-YBOoI8Mos2I/TjGze6He5QI/AAAAAAAAAA0/I71qhwi86jc/s1600/BUS.png, "Topología en bus")
+
+http://2.bp.blogspot.com/-YBOoI8Mos2I/TjGze6He5QI/AAAAAAAAAA0/I71qhwi86jc/s1600/BUS.png
+
+**_Topología en Estrella_**
+Los nodos son conectados a través de un componente central llamado _**concentrador**_ (este elemento también hace como conmutador, conocido también como _**Switch**_). Para este tipo, todos los recursos enviados desde el emisor deben pasar por el concentrador y luego serán transmitidos al destino. La principal desventaja de esta topología es que si el concentrador falla o se congestiona entonces cae completamente la red, además, la cantidad de nodos conectados depende de cuánto este soporta.
+
+![alt text](https://upload.wikimedia.org/wikipedia/commons/5/53/Netzwerktopologie_Stern.png, "Topología en estrella")
+
+
 
 ### Bibliografía
+
 [1] Reese, R. M. (2015). Learning Network Programming with Java. Packt Publishing Ltd.
+
 [2] Arboleda, L. (2012). Programación en Red con Java.
+
 [3] Nagappan, R., Skoczylas, R., & Sriganesh, R. P. (2003). Developing Java web services: architecting and developing secure web services using Java. John Wiley & Sons.
+
 [4] Tanenbaum, A. S. (2003). Redes de computadoras. Pearson educación. Quinta edición.
+
 [5] Harold, E. (2004). Java network programming. " O'Reilly Media, Inc.".
+
 [6] https://ruav.edu.co/
 
 
