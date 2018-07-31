@@ -31,6 +31,18 @@ En términos generales una red se encuentra integrada por los siguientes element
 + _Medios_: es la forma como se conectan los dispositivos.
 + _Recursos_: archivos, impresoras, datos u otros elementos que utilizan ya sea los servidores o los clientes. 
 
+Clasificación de las redes
+
+Las redes pueden ser clasificadas teniendo en cuenta la distancia geográfica entre sus nodos, entre estas se encuentran:
+•	Redes de área local: LAN (Local Area Network)
+•	Redes de Área Amplia: WAN (Wide Area Network)
+•	Redes Metropolitanas: MAN (Metropolitan Area Network)
+
+__Las redes de área local (LAN)__
+Los enlaces suelen pertenecer a la organización, emplean líneas de alta velocidad y tienen a ser de “buena calidad”. Este de redes tienden a cubrir una casa o un edificio.
+
+__Redes de área amplia (WAN)__
+Debido a la necesidad de tener redes de mayor cobertura (por ejemplo, el caso de las empresas que tienen sedes en distintos puntos geográficos) la red LAN paso a convertirse en una red de área amplia (WAN). En una red WAN, los enlaces suelen ser lentos y propensos a errores. 
 
 
 
