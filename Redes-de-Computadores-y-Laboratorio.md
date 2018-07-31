@@ -26,10 +26,10 @@ Algunas ventajas del trabajo en red se encuentran:
 Una red se encuentra compuesta por elementos físicos y lógicos (software). Los elementos físicos están conformados por nodos y enlaces (Figura 1). Por otra parte, los elementos lógicos se encuentran divididos en dos tipos y dependen de su función, en primer lugar, se encuentra el software dedicado al control y administración de la red, en segundo lugar, está el software básico de comunicaciones y control.
 
 En términos generales una red se encuentra integrada por los siguientes elementos:
-+ Servidores: proporcionan recursos compartidos.
-+ Clientes: solicitan y tienen acceso a recursos compartidos.
-+ Medios: es la forma como se conectan los dispositivos.
-+ Recursos: archivos, impresoras, datos u otros elementos que utilizan ya sea los servidores o los clientes. 
++ _Servidores_: proporcionan recursos compartidos.
++ _Clientes_: solicitan y tienen acceso a recursos compartidos.
++ _Medios_: es la forma como se conectan los dispositivos.
++ _Recursos_: archivos, impresoras, datos u otros elementos que utilizan ya sea los servidores o los clientes. 
 
 
 
