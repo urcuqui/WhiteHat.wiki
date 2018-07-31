@@ -52,18 +52,18 @@ __Redes metropolitanas (MAN)__
 Tienden a abarcar la distancia de un campus o una ciudad. Tienen un tamaño intermedio entre las LAN y WAN. En la actualidad este tipo de redes utilizan fibra óptica y otras tecnologías que permiten un intercambio rápido de la información como Gigabit Ethernet, ATM, FDDI o enlaces inalámbricos. 
 No pertenece a una organización sino a un conjunto de grupo de usuarios, en donde su principal objetivo es compartir recursos a nivel regional. 
 
-Un ejemplo de una MAN es la RUAV [4], organización académica avanzada conformada por instituciones universitarias y de investigación.
+Un ejemplo de una MAN es la RUAV [6], organización académica avanzada conformada por instituciones universitarias y de investigación.
 
-
+![alt text](http://erg.abdn.ac.uk/users/gorry/eg3561/images/man.gif "Metropolitan Area Networks (MANs)")
 
 
 
 ### Bibliografía
-+ Reese, R. M. (2015). Learning Network Programming with Java. Packt Publishing Ltd.
-+ Arboleda, L. (2012). Programación en Red con Java.
-+ Nagappan, R., Skoczylas, R., & Sriganesh, R. P. (2003). Developing Java web services: architecting and developing secure web services using Java. John Wiley & Sons.
-+ Tanenbaum, A. S. (2003). Redes de computadoras. Pearson educación. Quinta edición.
-+ Harold, E. (2004). Java network programming. " O'Reilly Media, Inc.".
-+ https://ruav.edu.co/
+[1] Reese, R. M. (2015). Learning Network Programming with Java. Packt Publishing Ltd.
+[2] Arboleda, L. (2012). Programación en Red con Java.
+[3] Nagappan, R., Skoczylas, R., & Sriganesh, R. P. (2003). Developing Java web services: architecting and developing secure web services using Java. John Wiley & Sons.
+[4] Tanenbaum, A. S. (2003). Redes de computadoras. Pearson educación. Quinta edición.
+[5] Harold, E. (2004). Java network programming. " O'Reilly Media, Inc.".
+[6] https://ruav.edu.co/
 
 
