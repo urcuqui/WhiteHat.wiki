@@ -45,10 +45,10 @@ Los enlaces suelen pertenecer a la organización, emplean líneas de alta veloci
 
 __Redes de área amplia (WAN)__
 
-Debido a la necesidad de tener redes de mayor cobertura (por ejemplo, el caso de las empresas que tienen sedes en distintos puntos geográficos) la red LAN paso a convertirse en una red de área amplia (WAN). En una red WAN, los enlaces suelen ser lentos y propensos a errores. 
+Debido a la necesidad de tener redes de mayor cobertura (por ejemplo, el caso de las empresas que tienen sedes en distintos puntos geográficos) la red LAN paso a convertirse en una red de área amplia (WAN), por ello el número de usuarios se incrementa. En una red WAN, los enlaces suelen ser lentos y propensos a errores. 
 
-
-
+__Redes metropolitanas (MAN)__
+Tienden a abarcar la distancia de un campus o una ciudad. Tienen un tamaño intermedio entre las LAN y WAN
 
 
 
