@@ -4,7 +4,7 @@ La presente Wiki aborda los conceptos teóricos  acerca de la red de computadora
 
 ## Tabla del contenido teórico 
 - [Definición de Red](#definición-de-red).
-- [Bibliografía](#Bibliografía).
+- [Bibliografía](#bibliografía).
 
 ### Definición de Red
 Las redes surgen de la necesidad de compartir información en el momento oportuno-
