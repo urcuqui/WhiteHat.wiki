@@ -11,6 +11,26 @@ Las redes surgen de la necesidad de compartir información en el momento oportun
 
 La red se puede definir cómo un **sistema de comunicación** que permite el intercambio de información entre los agentes (equipos) que lo integran, estos elementos cuentan con capacidad de procesamiento, también, pueden comunicarse con otros para el consumo de servicios y pueden estar en ubicados en lugares dispersos geográficamente. 
 
+Los equipos pueden compartir distintos tipos de elementos, por ejemplo:
++ Información
++ Base de datos
++ Impresoras
++ Recursos de hardware
+
+Algunas ventajas del trabajo en red se encuentran:
++ Reducción de costos y tiempo.
++ Estandarización en las aplicaciones, es decir, la comunicación.
++ Mejora en la integridad y disponibilidad de la información
++ Mejora los procesos de la organización y las comunicaciones 
+
+Una red se encuentra compuesta por elementos físicos y lógicos (software). Los elementos físicos están conformados por nodos y enlaces (Figura 1). Por otra parte, los elementos lógicos se encuentran divididos en dos tipos y dependen de su función, en primer lugar, se encuentra el software dedicado al control y administración de la red, en segundo lugar, está el software básico de comunicaciones y control.
+
+
+
+
+
+
+
 ### Bibliografía
 + Reese, R. M. (2015). Learning Network Programming with Java. Packt Publishing Ltd.
 + Arboleda, L. (2012). Programación en Red con Java.
