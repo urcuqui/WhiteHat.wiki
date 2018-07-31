@@ -41,7 +41,7 @@ Las redes pueden ser clasificadas teniendo en cuenta la distancia geográfica en
 
 __Las redes de área local (LAN)__
 
-Los enlaces suelen pertenecer a la organización, emplean líneas de alta velocidad y tienen a ser de “buena calidad”. Este de redes tienden a cubrir una casa o un edificio.
+Los enlaces suelen pertenecer a la organización, emplean líneas de alta velocidad y tienen a ser de “buena calidad”. Este tipo de redes tienden a cubrir una casa o un edificio.
 
 __Redes de área amplia (WAN)__
 
