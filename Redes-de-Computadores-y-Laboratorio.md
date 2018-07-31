@@ -5,6 +5,7 @@ La presente Wiki aborda los conceptos teóricos  acerca de la red de computadora
 ## Contenido teórico 
 - [Definición de Red](#definición-de-red)
   * [Clasificación de las redes](#clasificación-de-las-redes)
+  * [Estructura de una red y tipologías](#estructura-de-una-red)
 - [Bibliografía](#bibliografía).
 
 ### Definición de Red
@@ -57,6 +58,11 @@ Un ejemplo de una MAN es la RUAV [6], organización académica avanzada conforma
 ![alt text](http://erg.abdn.ac.uk/users/gorry/eg3561/images/man.gif "Metropolitan Area Networks (MANs)")
 
 http://erg.abdn.ac.uk/users/gorry/eg3561/intro-pages/man.html
+
+### Estructura de una red
+
+El patrón geométrico que representa la conexión de los nodos y los enlaces se denomina tipología 
+
 
 
 ### Bibliografía
