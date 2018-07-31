@@ -48,7 +48,12 @@ __Redes de área amplia (WAN)__
 Debido a la necesidad de tener redes de mayor cobertura (por ejemplo, el caso de las empresas que tienen sedes en distintos puntos geográficos) la red LAN paso a convertirse en una red de área amplia (WAN), por ello el número de usuarios se incrementa. En una red WAN, los enlaces suelen ser lentos y propensos a errores. 
 
 __Redes metropolitanas (MAN)__
-Tienden a abarcar la distancia de un campus o una ciudad. Tienen un tamaño intermedio entre las LAN y WAN
+
+Tienden a abarcar la distancia de un campus o una ciudad. Tienen un tamaño intermedio entre las LAN y WAN. En la actualidad este tipo de redes utilizan fibra óptica y otras tecnologías que permiten un intercambio rápido de la información como Gigabit Ethernet, ATM, FDDI o enlaces inalámbricos. 
+No pertenece a una organización sino a un conjunto de grupo de usuarios, en donde su principal objetivo es compartir recursos a nivel regional. 
+
+Un ejemplo de una MAN es la RUAV [4], organización académica avanzada conformada por instituciones universitarias y de investigación.
+
 
 
 
@@ -59,6 +64,6 @@ Tienden a abarcar la distancia de un campus o una ciudad. Tienen un tamaño inte
 + Nagappan, R., Skoczylas, R., & Sriganesh, R. P. (2003). Developing Java web services: architecting and developing secure web services using Java. John Wiley & Sons.
 + Tanenbaum, A. S. (2003). Redes de computadoras. Pearson educación. Quinta edición.
 + Harold, E. (2004). Java network programming. " O'Reilly Media, Inc.".
-
++ https://ruav.edu.co/
 
 
