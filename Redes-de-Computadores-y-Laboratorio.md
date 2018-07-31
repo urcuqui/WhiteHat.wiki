@@ -5,7 +5,7 @@ La presente Wiki aborda los conceptos teóricos  acerca de la red de computadora
 ## Contenido teórico 
 - [Definición de Red](#definición-de-red)
   * [Clasificación de las redes](#clasificación-de-las-redes)
-  * [Estructura de una red y tipologías](#estructura-de-una-red)
+  * [Estructura de una red y topologías](#estructura-de-una-red)
 - [Bibliografía](#bibliografía).
 
 ### Definición de Red
@@ -26,6 +26,9 @@ Algunas ventajas del trabajo en red se encuentran:
 + Mejora los procesos de la organización y las comunicaciones 
 
 Una red se encuentra compuesta por elementos físicos y lógicos (software). Los elementos físicos están conformados por nodos y enlaces (Figura 1). Por otra parte, los elementos lógicos se encuentran divididos en dos tipos y dependen de su función, en primer lugar, se encuentra el software dedicado al control y administración de la red, en segundo lugar, está el software básico de comunicaciones y control.
+
+![alt text](https://image.slidesharecdn.com/networkanalysislecture-150320110618-conversion-gate01/95/network-analysis-lecture-9-638.jpg?cb=1426867653 "Network")
+Figura 1. Red
 
 En términos generales una red se encuentra integrada por los siguientes elementos:
 + _Servidores_: proporcionan recursos compartidos.
@@ -61,7 +64,7 @@ http://erg.abdn.ac.uk/users/gorry/eg3561/intro-pages/man.html
 
 ### Estructura de una red
 
-El patrón geométrico que representa la conexión de los nodos y los enlaces se denomina tipología 
+El patrón geométrico que representa la conexión de los nodos y los enlaces se denomina topologia 
 
 
 
