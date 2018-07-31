@@ -39,9 +39,9 @@ En términos generales una red se encuentra integrada por los siguientes element
 ### Clasificación de las redes
 
 Las redes pueden ser clasificadas teniendo en cuenta la distancia geográfica entre sus nodos, entre estas se encuentran:
-•	Redes de área local: LAN (Local Area Network)
-•	Redes de Área Amplia: WAN (Wide Area Network)
-•	Redes Metropolitanas: MAN (Metropolitan Area Network)
++	_**Redes de área local: LAN (Local Area Network)**_
++	_**Redes de Área Amplia: WAN (Wide Area Network)**_
++	_**Redes Metropolitanas: MAN (Metropolitan Area Network)**_
 
 __Las redes de área local (LAN)__
 
@@ -64,9 +64,12 @@ http://erg.abdn.ac.uk/users/gorry/eg3561/intro-pages/man.html
 
 ### Estructura de una red
 
-El patrón geométrico que representa la conexión de los nodos y los enlaces se denomina topologia 
+El patrón geométrico que representa la conexión de los nodos y los enlaces se denomina topología.  
+Dependiendo de la topología de red así será la forma de determinar su configuración y comunicación. Su estructura se encuentra compuesta por:
+1. 	Máquinas **_hosts_**: máquinas que se interconectan
+2. 	**_Subred_** de comunicaciones: su función es interconectar los hosts y transportar información entre ellos.  
 
-
+Existen tres topologías base, estas son:
 
 ### Bibliografía
 [1] Reese, R. M. (2015). Learning Network Programming with Java. Packt Publishing Ltd.
