@@ -2,10 +2,10 @@
 
 La presente Wiki aborda los conceptos teóricos  acerca de la red de computadoras y el uso de la API de Java para la programación en la red.
 
-## Tabla del contenido teórico 
-* [Definición de Red](#definición-de-red).
-* * [Clasificación de las redes]: (#clasificación-de-las-redes).
-* [Bibliografía](#bibliografía).
+## Contenido teórico 
+- [Definición de Red](#definición-de-red)
+  * [Clasificación de las redes](#clasificación-de-las-redes)
+- [Bibliografía](#bibliografía).
 
 ### Definición de Red
 Las redes surgen de la necesidad de compartir información en el momento oportuno-
@@ -32,7 +32,7 @@ En términos generales una red se encuentra integrada por los siguientes element
 + _Medios_: es la forma como se conectan los dispositivos.
 + _Recursos_: archivos, impresoras, datos u otros elementos que utilizan ya sea los servidores o los clientes. 
 
-# Clasificación de las redes
+### Clasificación de las redes
 
 Las redes pueden ser clasificadas teniendo en cuenta la distancia geográfica entre sus nodos, entre estas se encuentran:
 •	Redes de área local: LAN (Local Area Network)
