@@ -83,7 +83,8 @@ Es el método más sencillo y consiste de un solo cable llamado línea principal
 http://2.bp.blogspot.com/-YBOoI8Mos2I/TjGze6He5QI/AAAAAAAAAA0/I71qhwi86jc/s1600/BUS.png
 
 **_Topología en Estrella_**
-Los nodos son conectados a través de un componente central llamado concentrador (conocido también como __**Hub**__) o conmutador (también conocido como __**Switch**__). Para este tipo, todos los recursos enviados desde el emisor deben pasar por el concentrador y luego serán transmitidos al destino. La principal desventaja de esta topología es que si el concentrador falla o se congestiona entonces cae completamente la red, además, la cantidad de nodos conectados depende de cuánto este soporta. Se utiliza muy a menudo en redes tipo LAN. 
+
+Los nodos son conectados a través de un componente central llamado concentrador (conocido también como __**Hub**__) o conmutador (también conocido como __**Switch**__). Para este tipo, todos los recursos enviados desde el emisor deben pasar por el componente central y luego serán transmitidos al destino. La principal desventaja de esta topología es que si el concentrador o el conmutador falla o se congestiona entonces cae completamente la red, además, la cantidad de nodos conectados depende de cuánto este soporta. Se utiliza muy a menudo en redes tipo LAN. 
 
 ![alt text](https://sites.google.com/site/telecomunicacionaa/_/rsrc/1468867220356/topologia-de-estrella/Estrella.png?height=195&width=200, "Topología en estrella")
 
