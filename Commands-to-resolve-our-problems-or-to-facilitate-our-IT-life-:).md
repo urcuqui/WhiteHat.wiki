@@ -34,6 +34,11 @@ finally, execute the next line
 ```
 . ~/.bashrc
 ```
+The next command allows us to find the path of a specific file name
+```
+find -name "file name"
+```
+
 ### Configure a IP to out Internet
 The idea is to configure the next "interfaces" with the parameters to out internet 
 ```
