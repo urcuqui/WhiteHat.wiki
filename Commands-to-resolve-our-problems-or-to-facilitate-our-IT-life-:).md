@@ -138,3 +138,7 @@ stop one container with its ID
 get the docker container shell 
 
 >sudo docker exec -i -t docker-id /bin/bash
+
+erase everything 
+
+>docker system prune
