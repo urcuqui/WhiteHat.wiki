@@ -65,6 +65,18 @@ Generally commands... erase, move and copy files.
 `cp -a /source/. /dest/`
 `rm -r [folder]/*`
 
+#### Ubuntu
+
++ Restart your password 
+
+The idea is to enter the recovery mode, just only use "shift" before the log screen. When you are there so let's use the next command 
+```
+mount -n -o remount, rw /
+```
+Next, use the next command to restart the password according to the user.
+```
+passwd username_here
+```
 ## Windows
 
 ### How kill a process running in windows 
