@@ -40,4 +40,6 @@ int main(void)
     return 0;
 }
 ```
+look that that it has a relative path name, we can change the PATH to use our own program instead of the regular /usr/bin/passwd.
 
+First, I'm going to print all the alias with the command `export -p`. Next, I'm going to make a temporal directory in tmp called "ls", the next step is changing the command ls to another one like cat `cp /bin/cat /tmp/ls`
