@@ -12,9 +12,9 @@ These are the topics that I'm going to mention:
 
 ## App-script
 
-The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level, let's see the theory behind it. 
+The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level.
 
-Once we are in the SHH terminal we can see three files, 
+Once we are in the SHH terminal we can see three files:
 ```
 Makefile  ch11  ch11.c
 ```
@@ -43,3 +43,5 @@ int main(void)
 look that that it has a relative path name, we can change the PATH to use our own program instead of the regular /usr/bin/passwd.
 
 First, I'm going to print all the alias with the command `export -p`. Next, I'm going to make a temporal directory in tmp called "ls", the next step is changing the command ls to another one like cat `cp /bin/cat /tmp/ls`
+
+The final step is to make an ALIAS `PATH=/tmp/ls:$PATH`
