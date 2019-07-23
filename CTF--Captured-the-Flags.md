@@ -25,4 +25,19 @@ with the command `ls -l` we can see their permissions
 -r-sr-x--- 1 app-script-ch11-cracked app-script-ch11 7252 May 19 18:34 ch11
 -r--r----- 1 app-script-ch11-cracked app-script-ch11  187 May 19 18:34 ch11.c
 ```
-From the last captured we can see that we have a SUID shell Script, let's see its content (it has readable permissions). SUID file is a special file permission for executable files which enables other users to run the file with effective permissions of the file owner (__Linux__).
+From the last captured we can see that we have a SUID shell Script. SUID file is a special file permission for executable files which enables other users to run the file with effective permissions of the file owner (__Linux__).
+
+According to the CTF website, the script uses a system call where we can find the file .passwd
+```
+#include <stdlib.h>
+#include <sys/types.h>
+#include <unistd.h>
+
+int main(void)
+{
+    setreuid(geteuid(), geteuid());
+    system("ls /challenge/app-script/ch11/.passwd");
+    return 0;
+}
+```
+
