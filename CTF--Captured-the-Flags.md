@@ -14,6 +14,7 @@ These are the topics that I'm going to mention:
 
 The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level, let's see the theory behind it. 
 
-> Makefile  ch11  ch11.c
-
 Once we are in the SHH terminal we can see three files, 
+```
+Makefile  ch11  ch11.c
+```
