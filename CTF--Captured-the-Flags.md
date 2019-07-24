@@ -7,10 +7,10 @@ In this Wiki I'm going to review and resolve some captured the flags from differ
 + Defcon
 
 These are the topics that I'm going to mention:
-- App-script
-- Network analysis
+- [Appscript]($App-script)
+- [Network analysis](#Network-Analysis)
 
-## App-script
+## App script
 
 The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level.
 
