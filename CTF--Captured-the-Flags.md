@@ -53,6 +53,7 @@ The final step is to make an ALIAS `PATH=/tmp/ls:$PATH`
 **Root Me** :skull:
 
 + **Ejercicio 1**
+
 An easy challenge is `FTP - authentication` which gives us a network capture, the idea of this is to find the password in the FTP communication. Once you have the file you can open it with Wireshark and apply the option "Follow TCP Stream" where you can find the flag. 
 
 + **Ejercicio 2**
