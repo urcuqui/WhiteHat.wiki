@@ -7,11 +7,12 @@ In this Wiki I'm going to review and resolve some captured the flags from differ
 + Defcon
 
 These are the topics that I'm going to mention:
-- [Appscript]($App-script)
-- [Network analysis](#Network-Analysis)
+- [Apps script]($App-script)
+- [Network Analysis](#Network-Analysis)
 
 ## App script
 
+**Root Me** :skull:
 The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level.
 
 Once we are in the SHH terminal we can see three files:
@@ -45,3 +46,8 @@ look that that it has a relative path name, we can change the PATH to use our ow
 First, I'm going to print all the alias with the command `export -p`. Next, I'm going to make a temporal directory in tmp called "ls", the next step is changing the command ls to another one like cat `cp /bin/cat /tmp/ls`
 
 The final step is to make an ALIAS `PATH=/tmp/ls:$PATH`
+
+## Network Analysis
+
+**Root Me** :skull:
+An easy challenge is `FTP - authentication` which gives us a network capture, the idea of this is to find the password in the FTP communication. Once you have the file you can open it with Wireshark and apply the option "Follow TCP Stream" where you can find the flag. 
