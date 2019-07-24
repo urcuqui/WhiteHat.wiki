@@ -13,6 +13,7 @@ These are the topics that I'm going to mention:
 ## App script
 
 **Root Me** :skull:
+
 The first challenge is from the Root-me webpage (_bash - System 1_) that according to its information it has a "very easy" level.
 
 Once we are in the SHH terminal we can see three files:
@@ -50,4 +51,5 @@ The final step is to make an ALIAS `PATH=/tmp/ls:$PATH`
 ## Network Analysis
 
 **Root Me** :skull:
+
 An easy challenge is `FTP - authentication` which gives us a network capture, the idea of this is to find the password in the FTP communication. Once you have the file you can open it with Wireshark and apply the option "Follow TCP Stream" where you can find the flag. 
