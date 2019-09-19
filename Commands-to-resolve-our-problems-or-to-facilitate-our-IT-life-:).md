@@ -1,4 +1,4 @@
-# Tools to windows and linux, commands and other thinks
+# Tools to windows and Linux, commands and other things
 
 
 **Table of Contents**
@@ -8,7 +8,7 @@
 | [Github](#github)
 | [PostGreSQL](#postgresql)
 | [Docker](#docker)
-
+| [AWS](#AWS)
 ---
 
 ## Linux
@@ -137,6 +137,9 @@ see the view form
 
 > \d view 
 
+
+***
+
 ## Docker
 
 list the docker containers 
@@ -154,3 +157,10 @@ get the docker container shell
 erase everything 
 
 >docker system prune
+
+***
+
+## AWS
+
+the next command allows us to list our buckets
+`aws s3 ls`
