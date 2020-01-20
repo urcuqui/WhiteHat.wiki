@@ -7,7 +7,7 @@ In order to get the netflows for our analyzing we can use the next tools that wi
 + Softflowd allows us to send the netflows according to our network data
 + Nfdump has the tools to get and process the netflow files that we have gotten from softflowd
 
-**Settings**
+**_Settings_**
 
 We can modify the softflowd interface through the next file, it is important to define the IP and port. 
 ```
@@ -25,18 +25,23 @@ statistics is a command from softlowd who shows some statistics of our flows.
 ```
 softflowctl statistics
 ```
-
+_nfdump_
 
 ```
 sudo systemctl enable nfdump.service
 ```
 Let's stop the service to change the settings (the port)
 ```
-sudo vi /lib/systemd/system/nfdump.service
+sudo pico /lib/systemd/system/nfdump.service
 ```
 The nfdump's settings file is this
 ```
 sudo vi /lib/systemd/system/nfdump.service
+```
+Reload systemd daemons and start ndfdump:
+```
+sudo systemctl daemon-reload
+sudo systemctl start nfdump.service
 ```
 
 ## Port Scan Detection
