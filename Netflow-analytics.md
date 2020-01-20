@@ -8,6 +8,7 @@ In order to get the netflows for our analyzing we can use the next tools that wi
 + Nfdump has the tools to get and process the netflow files that we have gotten from softflowd
 
 **_Settings_**
+
 _Softflowd_
 
 We can modify the softflowd interface through the next file, it is important to define the IP and port. 
