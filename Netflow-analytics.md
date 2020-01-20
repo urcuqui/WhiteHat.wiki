@@ -77,3 +77,4 @@ nfdump -r [input file] 'net 8.8.8.8/32'
 + https://ixnfo.com/en/installing-and-using-softflowd.html
 + https://elf11.github.io/2015/09/10/NetFlows-data-generation.html
 + https://blog.programster.org/nfdump-cheatsheet
++ https://www.first.org/resources/papers/conference2006/haag-peter-papers.pdf
