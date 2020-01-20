@@ -5,7 +5,12 @@
 In order to get the netflows for our analyzing we can use the next tools that will help us in this task:
 
 + Softflowd allows us to send the netflows according to our network data
-+ Nfdump has the tools to process the netflow files
++ Nfdump has the tools to get and process the netflow files that we have gotten from softflowd
+
+**Settings**
+```
+sudo systemctl enable nfdump.service
+```
 
 ## Port Scan Detection
 
