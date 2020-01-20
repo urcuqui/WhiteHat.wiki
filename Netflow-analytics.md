@@ -60,6 +60,8 @@ Convert to CSV
 ```
 nfdump -r file -o csv > output.csv
 ```
+We can see the information of each field in the next URL "https://github.com/phaag/nfdump/blob/4dafc2dc050a7371afb2e0934f7989876bfc0870/bin/parse_csv.pl"
+
 Filter IP
 ```
 nfdump -r [input file] 'net 8.8.8.8/32'
