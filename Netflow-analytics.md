@@ -43,7 +43,27 @@ Reload systemd daemons and start ndfdump:
 sudo systemctl daemon-reload
 sudo systemctl start nfdump.service
 ```
+We can be sure if the ports are OK using the netstat
+```
+netstat -n --udp --listen
+```
+Using the next command we can print the data through nfdump
+```
+nfdump -R /var/cache/nfdump
+```
 
+## Ndfump to manage the flows
+
+nfdump -r nfcapd.2017xxxxx -o extended -o csv -q
+
+Convert to CSV
+```
+nfdump -r file -o csv > output.csv
+```
+Filter IP
+```
+nfdump -r [input file] 'net 8.8.8.8/32'
+```
 ## Port Scan Detection
 
 
@@ -51,3 +71,5 @@ sudo systemctl start nfdump.service
 + https://www.securityartwork.es/2019/02/26/analizando-nuestra-red-iv/#more-27645
 + https://mattjhayes.com/2018/08/19/collecting-netflow-with-nfcapd-and-nfdump/
 + https://ixnfo.com/en/installing-and-using-softflowd.html
++ https://elf11.github.io/2015/09/10/NetFlows-data-generation.html
++ https://blog.programster.org/nfdump-cheatsheet
