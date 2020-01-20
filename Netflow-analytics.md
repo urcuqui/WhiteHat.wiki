@@ -8,8 +8,35 @@ In order to get the netflows for our analyzing we can use the next tools that wi
 + Nfdump has the tools to get and process the netflow files that we have gotten from softflowd
 
 **Settings**
+
+We can modify the softflowd interface through the next file, it is important to define the IP and port. 
+```
+/etc/default/softflowd
+```
+Once the file was changed we can start the demon softflowd
+```
+/etc/init.d/softflowd start
+```
+Using the next command we can check if we are getting the data and changing them to flows.
+```
+softflowd -i interface -n IP:PORT -D
+```
+statistics is a command from softlowd who shows some statistics of our flows.
+```
+softflowctl statistics
+```
+
+
 ```
 sudo systemctl enable nfdump.service
+```
+Let's stop the service to change the settings (the port)
+```
+sudo vi /lib/systemd/system/nfdump.service
+```
+The nfdump's settings file is this
+```
+sudo vi /lib/systemd/system/nfdump.service
 ```
 
 ## Port Scan Detection
@@ -18,3 +45,4 @@ sudo systemctl enable nfdump.service
 ## References
 + https://www.securityartwork.es/2019/02/26/analizando-nuestra-red-iv/#more-27645
 + https://mattjhayes.com/2018/08/19/collecting-netflow-with-nfcapd-and-nfdump/
++ https://ixnfo.com/en/installing-and-using-softflowd.html
