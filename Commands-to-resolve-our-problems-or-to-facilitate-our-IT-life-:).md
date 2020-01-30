@@ -26,6 +26,10 @@ get the list of the ports used
 ```
 netstat -lntu
 ```
+print the memory ram used in our device
+```
+free -m
+```
 ### How create your own commands with alias
 
 The idea is to edit the next file when the program that you would like to use, in my case is "pico". 
