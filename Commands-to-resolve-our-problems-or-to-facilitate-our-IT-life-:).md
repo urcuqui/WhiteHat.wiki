@@ -100,6 +100,9 @@ You can use netstat, with that insert the next code in order to list the process
 with the selected process to kill, write the next line 
 
 `taskkill /PID typeID /F`
+The next command allows us to print the name and SID of a SAM in a windows computer(only in a cmd with root privileges)
+
+`wmic useraccount get name,sid`
 
 ## GitHub
 
