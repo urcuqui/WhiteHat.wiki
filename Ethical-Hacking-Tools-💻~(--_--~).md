@@ -1,7 +1,7 @@
 # Windows
 
 ## Password Cracking Tools
-+ pwdump7, it is a good tool to get the passsword hashes from a Security Account Manager (SAM)
++ pwdump7, it is a good tool to get the passsword hashes from a Security Account Manager (SAM) // we need administrator privilagies
 + ophcrack, allows us to crack the hashes in order to obtain the plain text passwords
 ****
 
