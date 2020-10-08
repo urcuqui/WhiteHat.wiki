@@ -8,7 +8,8 @@
 
 
 # Vulnerability Analysis
-+ Nessus
++ Qualys - license
++ Nessus - license
 + Nikto, it is an open-source web server scanner
 
 
