@@ -12,7 +12,10 @@
 + Nessus - license
 + Nikto, it is an open-source web server scanner
 
-
+# Malware
+## Virus
+**Virus Maker**
++ JPS Virus Maker 3.0
 
 # Password Cracking Tools
 ## Windows
