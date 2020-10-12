@@ -19,7 +19,10 @@
 + Internet Worm Maker Thing
 
 # Malware Analysis Tools
+## Static
+**Dissasembling and Debugging Tools**
 + IDA
+## Dynamic
 
 # Password Cracking Tools
 ## Windows
