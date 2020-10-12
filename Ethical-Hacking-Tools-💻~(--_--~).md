@@ -16,11 +16,15 @@
 ## Virus
 **Virus Maker**
 + JPS Virus Maker 3.0
++ Internet Worm Maker Thing
+
+# Malware Analysis Tools
++ IDA
 
 # Password Cracking Tools
 ## Windows
 + pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
-+ ophcrack, allows us to crack the hashes in order to obtain the plain text passwords
++ ophcrack, allows us to crack the hashes in order to get plain text passwords
 ****
 
 # Malware
