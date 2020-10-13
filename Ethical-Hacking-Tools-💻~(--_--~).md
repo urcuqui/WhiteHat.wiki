@@ -22,7 +22,15 @@
 ## Static
 **Dissasembling and Debugging Tools**
 + IDA
++ OllyDog is a debugger for binary code analysis when the source code is not available
+
 ## Dynamic
+**Port Monitoring Tools**
++ TCP View
+**Windows Startup Programs Monitoring Tools**
++ Autoruns 
+**Registry Monitoring Tools**
++ jv16 Power Tools
 
 # Password Cracking Tools
 ## Windows
