@@ -28,6 +28,7 @@
 
 **Port Monitoring Tools**
 + TCP View
++ CurrPorts
 
 **Windows Startup Programs Monitoring Tools**
 + Autoruns 
@@ -36,6 +37,7 @@
 + jv16 Power Tools
 
 # Password Cracking Tools
+
 ## Windows
 + pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
 + ophcrack, allows us to crack the hashes in order to get plain text passwords
@@ -45,3 +47,6 @@
 
 ### Trojans
 
+## Remote Access Trojans (RAT)
++ njRAT
++ Theef 
