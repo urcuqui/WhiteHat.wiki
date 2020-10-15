@@ -37,18 +37,20 @@
 ## Anti-Virus Software
 + ClamWin
 
-**Windows Startup Programs Monitoring Tools**
+# Windows Startup Programs Monitoring Tools
 + Autoruns 
++ WinPatrol
 
-**Registry Monitoring Tools**
+# Registry Monitoring Tools
 + jv16 Power Tools
 
 # Password Cracking Tools
 
 ## Windows
+
 + pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
 + ophcrack, allows us to crack the hashes in order to get plain text passwords
-****
+
 # Cryptography
 
 ## MD5 Hash Calculator
@@ -57,8 +59,8 @@
 
 # Malware
 
-### Trojans
+## Trojans
 
-## Remote Access Trojans (RAT)
+### Remote Access Trojans (RAT)
 + njRAT
 + Theef 
