@@ -13,6 +13,7 @@
 + Nikto, it is an open-source web server scanner
 
 # Malware
+
 ## Virus
 **Virus Maker**
 + JPS Virus Maker 3.0
@@ -25,6 +26,9 @@
 + OllyDog is a debugger for binary code analysis when the source code is not available
 
 ## Dynamic
+
+**Registry Monitoring Tools**
++ regshot, is an interesting tool that allows us to compare the changes in registry entries after installing/uninstalling a program
 
 **Port Monitoring Tools**
 + TCP View
@@ -45,6 +49,11 @@
 + pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
 + ophcrack, allows us to crack the hashes in order to get plain text passwords
 ****
+# Cryptography
+
+## MD5 Hash Calculator
+
++   HashTool  (windows tool)
 
 # Malware
 
