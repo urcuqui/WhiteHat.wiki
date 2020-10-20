@@ -184,3 +184,8 @@ erase everything
 
 the next command allows us to list our buckets
 `aws s3 ls`
+
+## Metasploit
+
+This will determine if we're in a VM
+`run post/windows/gather/checkvm`
