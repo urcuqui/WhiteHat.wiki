@@ -191,3 +191,7 @@ the next command allows us to list our buckets
 This will determine if we're in a VM
 
 `run post/windows/gather/checkvm`
+
+The next command will check for various exploits which we can run within our session to elevate our privileges
+
+`run post/multi/recon/local_exploit_suggester`
