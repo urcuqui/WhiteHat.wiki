@@ -64,3 +64,9 @@
 ### Remote Access Trojans (RAT)
 + njRAT
 + Theef 
+
+# Sniffing Tools
+
++ Wireshark
++ Colasoft Capsa (license), it is an interesting tool with descriptive information and some visualizations of a network data capture
+
