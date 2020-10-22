@@ -70,3 +70,5 @@
 + Wireshark
 + Colasoft Capsa (license), it is an interesting tool with descriptive information and some visualizations of a network data capture
 
+# Spoofing MAC Address
++ SMAC (Windows - License)
