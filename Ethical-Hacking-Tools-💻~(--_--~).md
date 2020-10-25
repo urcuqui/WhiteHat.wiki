@@ -69,6 +69,7 @@
 
 + Wireshark
 + Colasoft Capsa (license), it is an interesting tool with descriptive information and some visualizations of a network data capture
++ Cain & Abel (Windows tool), it's a password recovery tool that we can perform MITM attacks, for example using ARP poisoning
 
 # Spoofing MAC Address
 + SMAC (Windows - License)
