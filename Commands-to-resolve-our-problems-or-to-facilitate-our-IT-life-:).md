@@ -14,9 +14,14 @@
 ## Linux
 
 ### how to get information about the system
+
 the next command gets the information about the SO 
 ```
 cat /proc/version
+```
+get the current state of some variables of the system like CPU and RAM
+```
+top
 ```
 it finds a file with its name 
 ```
