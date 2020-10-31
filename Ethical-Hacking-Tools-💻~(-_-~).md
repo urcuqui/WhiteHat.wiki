@@ -1,3 +1,13 @@
+# Scanning 
+
+## Web
+
+**Directory**
++ gobuster
+
+**Wordpress Security Scanner**
++ wpscan
+
 # Enumeration
 ## Windows
 + Global Network Inventory (GNI)
