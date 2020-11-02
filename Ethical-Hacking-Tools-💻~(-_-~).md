@@ -91,3 +91,8 @@
 # Social Engineering Tools
 
 + The Social Engineering Toolkit (SET), it's an open-source Python driven tool, it has utilities to make spear-phishing attacks, website attacks, and among others. 
+
+# DoS & DDoS
+
++ metasploit
++ hping3 
