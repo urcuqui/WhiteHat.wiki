@@ -18,10 +18,12 @@
 + Hyena
 + NetBIOS enumerator
 + PowerView.ps1  |-> using the last program started we can use the next commands
- + `Get-NeUser | select cn`, enumerate the users
-  * `Get-NetGroup -GroupName *admin*` domain groups of admin
-  * https://gist.github.com/HarmJ0y/184f9822b195c52dd50c379ed3117993
-
+   + `Get-NeUser | select cn`, enumerate the users
+   * `Get-NetGroup -GroupName *admin*` domain groups of admin
+   * https://gist.github.com/HarmJ0y/184f9822b195c52dd50c379ed3117993
+   * Get-NetComputer -fulldata | select operatingsystem
+   * Invoke-ShareFinder
+   * Get-NetUser
 # Vulnerability Analysis
 + Qualys - license
 + Nessus - license
