@@ -114,6 +114,9 @@ The next command allows us to print the name and SID of a SAM in a windows compu
 
 `wmic useraccount get name,sid`
 
+Getting the powershell from bash
+`powershell -ep bypass`
+
 ## GitHub
 
 How know the list of repository associated to the .git.
