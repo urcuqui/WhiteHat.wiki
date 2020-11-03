@@ -15,6 +15,7 @@
 + SuperScan 4.1
 + Hyena
 + NetBIOS enumerator
++ PowerView.ps1  |-> using the last program started we can use `Get-NeUser | select cn`
 
 
 # Vulnerability Analysis
