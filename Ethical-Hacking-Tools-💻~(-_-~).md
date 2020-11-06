@@ -24,6 +24,11 @@
    * Get-NetComputer -fulldata | select operatingsystem
    * Invoke-ShareFinder
    * Get-NetUser
+
+## Linux & Windows
++ Bloodhound 
+
+
 # Vulnerability Analysis
 + Qualys - license
 + Nessus - license
