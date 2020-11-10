@@ -24,9 +24,12 @@
    * Get-NetComputer -fulldata | select operatingsystem
    * Invoke-ShareFinder
    * Get-NetUser
++ mimikatz.exe, is a post-exploitation tool mainly used for dumping user credentials inside of an active directory network
 
-## Linux & Windows
-+ Bloodhound 
+
+
+## Linux 
++ Bloodhound / SharpHound
 
 
 # Vulnerability Analysis
