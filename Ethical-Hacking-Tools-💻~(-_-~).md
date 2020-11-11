@@ -119,3 +119,8 @@
 + metasploit
 + hping3 
 + High Orbit Ion Cannon (HOIC), it is a network stress and DoS/DDoS attack application that sends HTTP POST and GET requests at a computer target
+
+# Stego Analysis
+
++ binwalk
++ steghide
