@@ -30,6 +30,7 @@
 
 ## Scripts
 + nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze> ... enumerates the shares
++ nmap --script firewall --traceroute <objective> ... passing a firewall and scanning an objetive
 
 ## Linux 
 + Bloodhound / SharpHound
