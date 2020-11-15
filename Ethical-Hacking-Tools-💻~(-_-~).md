@@ -26,7 +26,10 @@
    * Get-NetUser
 + mimikatz.exe, is a post-exploitation tool mainly used for dumping user credentials inside of an active directory network
 
+# NMAP
 
+## Scripts
++ nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze> ... enumerates the shares
 
 ## Linux 
 + Bloodhound / SharpHound
