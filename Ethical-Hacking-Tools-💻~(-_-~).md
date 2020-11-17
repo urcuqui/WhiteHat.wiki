@@ -129,3 +129,7 @@
 
 + binwalk
 + steghide
+
+# Detection Tools
+
++ WAF00F - Web Application Firewall (WAF) Detection Tool
