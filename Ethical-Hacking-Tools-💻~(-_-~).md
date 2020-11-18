@@ -129,7 +129,9 @@
 
 + binwalk
 + steghide, it one of the most famous steganography tools, but only it processes jpg files
-+ zteg, it is a perfect to tool to process different kinds of data, especially that are png files
++ zteg, it is a perfect tool to process different kinds of data, especially that are png files
++ Stegoveritas, it supports a lot of image files.
++ sonicvisualizer, 
 
 *exiftool* is a tool that allows us to check the metadata of any image file
 
