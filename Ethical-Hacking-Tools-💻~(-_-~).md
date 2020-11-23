@@ -88,8 +88,6 @@
 + John 
 + hydra
 
-
-
 # Cryptography
 
 ## MD5 Hash Calculator
@@ -141,12 +139,16 @@
 
 + WAF00F - Web Application Firewall (WAF) Detection Tool
 
-## IDS
+# IDS
 
 + SNORT
 
-## HoneyPots
+# HoneyPots
 
-###  Medium 
+##  Medium 
 
-+ HoneyBOT, it an useful honeypot for network security research or as part of a IDS defensive solution
++ HoneyBOT, it a useful honeypot for network security research or as part of an IDS defensive solution
+
+# Bypassing Network Defensive Mechanisms
+
++ HTTPort, it is a tools that implements HTTP/FTP tunneling
