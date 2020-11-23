@@ -32,6 +32,8 @@
 + `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze>` ... enumerates the shares
 + `nmap --script firewall --traceroute <objective>` ... passing a firewall and scanning an objetive
 + `nmap --script banner <objective>` ... banner grabbing
++ `nmap -sI <IP zombie> <objective>` ... zombie scanning
++ `nmap -sP <network>/<subnet> ... ping sweep
 
 ## Linux 
 + Bloodhound / SharpHound
@@ -142,3 +144,9 @@
 ## IDS
 
 + SNORT
+
+## HoneyPots
+
+###  Medium 
+
++ HoneyBOT, it an useful honeypot for network security research or as part of a IDS defensive solution
