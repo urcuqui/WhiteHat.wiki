@@ -9,6 +9,7 @@
 | [PostGreSQL](#postgresql)
 | [Docker](#docker)
 | [AWS](#AWS)
+| [Kali](#Kali)
 ---
 
 ## Linux
@@ -203,3 +204,12 @@ This will determine if we're in a VM
 The next command will check for various exploits which we can run within our session to elevate our privileges
 
 `run post/multi/recon/local_exploit_suggester`
+
+# Linux
+
+These are the commands that allow us to share a file using an apache server 
+
+`mkdir /var/www/html/share`
+`chmod -R 755 /var/www/html/share/ `
+
+
