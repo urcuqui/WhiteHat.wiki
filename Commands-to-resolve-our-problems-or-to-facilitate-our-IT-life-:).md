@@ -111,12 +111,18 @@ You can use netstat, with that insert the next code in order to list the process
 with the selected process to kill, write the next line 
 
 `taskkill /PID typeID /F`
-The next command allows us to print the name and SID of a SAM in a windows computer(only in a cmd with root privileges)
+The next command allows us to print the name and SID of a SAM in a windows computer (only in a cmd with root privileges)
 
 `wmic useraccount get name,sid`
 
 Getting the powershell from bash
 `powershell -ep bypass`
+
+This displays the status of the firewall 
+`netsh firewall show opmode`
+
+This turns off firewall state for all the profiles
+`netsh advfirewall set allprofiles state off`
 
 ## GitHub
 
