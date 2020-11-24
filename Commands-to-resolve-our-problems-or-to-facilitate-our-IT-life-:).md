@@ -205,11 +205,16 @@ The next command will check for various exploits which we can run within our ses
 
 `run post/multi/recon/local_exploit_suggester`
 
-# Linux
+# Kali
 
 These are the commands that allow us to share a file using an apache server 
 
 `mkdir /var/www/html/share`
+
 `chmod -R 755 /var/www/html/share/ `
 
+`chown -R www-data:www-data /var/www/html/share`
 
+`service apache2 start`
+
+`cp /root/Desktop/Backdoor.exe /var/www/html/share/`
