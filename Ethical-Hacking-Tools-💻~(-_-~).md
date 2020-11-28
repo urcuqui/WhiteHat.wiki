@@ -8,6 +8,13 @@
 **Wordpress Security Scanner**
 + wpscan
 
+**Web Server Reconnaissance**
++ Skipfish
+
+**Footprinting a Web Server**
++ httpprecon
+
+
 # Enumeration
 
 ## Windows
