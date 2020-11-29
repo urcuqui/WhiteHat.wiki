@@ -12,7 +12,8 @@
 + Skipfish
 
 **Footprinting a Web Server**
-+ httpprecon
++ httpprecon, banner grabbing windows tool
++ ID Serve,  banner grabbing windows tool
 
 
 # Enumeration
