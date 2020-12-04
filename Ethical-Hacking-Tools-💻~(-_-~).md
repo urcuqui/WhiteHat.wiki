@@ -6,7 +6,7 @@
 + gobuster
 
 **Files**
-+ gobuster, ´gobuster dir -uhttp://example.com -w wordlist.txt -x php,txt,html´
++ gobuster, `gobuster dir -uhttp://example.com -w wordlist.txt -x php,txt,html`
 
 
 **Wordpress Security Scanner**
