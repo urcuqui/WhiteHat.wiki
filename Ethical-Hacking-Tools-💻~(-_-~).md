@@ -20,7 +20,11 @@
 + ID Serve,  banner grabbing windows tool
 
 **Fingerprinting**
-+ uniscan
++ uniscanv
+
+**Analysis and reports**
++ OWASP Zap
++ Vega
 
 # Enumeration
 
