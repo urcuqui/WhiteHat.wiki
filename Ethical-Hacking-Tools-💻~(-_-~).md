@@ -25,6 +25,7 @@
 **Analysis and reports**
 + OWASP Zap
 + Vega
++ Acunetix Web Vulnerability Scanner (WVS)
 
 # Enumeration
 
