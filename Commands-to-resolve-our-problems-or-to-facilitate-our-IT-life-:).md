@@ -16,10 +16,20 @@
 
 ### how to get information about the system
 
-the next command gets the information about the SO 
+the next commands get the information about the SO 
 ```
 cat /proc/version
 ```
+```
+cat /etc/*release
+```
+```
+uname -a 
+```
+```
+cat /etc/issue
+```
+
 get the current state of some variables of the system like CPU and RAM
 ```
 top
