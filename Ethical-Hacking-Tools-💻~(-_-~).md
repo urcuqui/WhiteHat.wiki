@@ -25,7 +25,7 @@
 **Analysis and reports**
 + OWASP Zap
 + Vega
-+ Acunetix Web Vulnerability Scanner (WVS)
++ Acunetix Web Vulnerability Scanner (WVS) - Windows tool
 
 # Enumeration
 
