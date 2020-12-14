@@ -10,6 +10,7 @@
 | [Docker](#docker)
 | [AWS](#AWS)
 | [Kali](#Kali)
+| [Python](#Python)
 ---
 
 ## Linux
@@ -234,3 +235,8 @@ These are the commands that allow us to share a file using an apache server
 `service apache2 start`
 
 `cp /root/Desktop/Backdoor.exe /var/www/html/share/`
+
+
+# Python
+
+`python -m http.server <port>`
