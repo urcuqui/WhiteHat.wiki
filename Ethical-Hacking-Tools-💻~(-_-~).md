@@ -11,6 +11,7 @@
 
 **Wordpress Security Scanner**
 + wpscan
++ N-Stalker
 
 **Web Server Reconnaissance**
 + Skipfish
