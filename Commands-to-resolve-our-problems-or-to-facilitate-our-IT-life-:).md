@@ -11,6 +11,7 @@
 | [AWS](#AWS)
 | [Kali](#Kali)
 | [Python](#Python)
+| [Powershell](#Powershell)
 ---
 
 ## Linux
@@ -240,3 +241,8 @@ These are the commands that allow us to share a file using an apache server
 # Python
 
 `python -m http.server <port>`
+
+# Powershell
+
+`Get-FileHash -Algorithm MD5 file.txt`
+
