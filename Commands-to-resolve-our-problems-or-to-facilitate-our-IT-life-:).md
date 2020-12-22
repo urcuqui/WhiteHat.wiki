@@ -246,3 +246,9 @@ These are the commands that allow us to share a file using an apache server
 
 `Get-FileHash -Algorithm MD5 file.txt`
 
+Getting information about the Alternate Data Streams (ADS), where ADS allows files to contain more than one stream of data
+`Get-Item -Path file.exe -Stream *`
+
+# others
+
+`wmic process call create $(Resolve-Path file.exe:streamname)`
