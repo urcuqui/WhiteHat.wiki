@@ -61,7 +61,8 @@ print the list of users of a system
 less /etc/passwd
 ```
 find privileges 
-`find / -perm -u=s -type f 2>/dev/null`
+```
+find / -perm -u=s -type f 2>/dev/null
 ```
 ### How create your own commands with alias
 
