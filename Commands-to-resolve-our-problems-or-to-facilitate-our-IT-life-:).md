@@ -60,7 +60,9 @@ print the list of users of a system
 ```
 less /etc/passwd
 ```
-
+find privileges 
+`find / -perm -u=s -type f 2>/dev/null`
+```
 ### How create your own commands with alias
 
 The idea is to edit the next file when the program that you would like to use, in my case is "pico". 
