@@ -204,3 +204,5 @@
 # Cryptography
 
 + HashCalc, calculating One-Way Hashes
++ CryptoForge, it is a tool that allows us to encrypt things using strong encryption algorithms.
++ BCTextEncoder is a way for encoding and decoding text data.
