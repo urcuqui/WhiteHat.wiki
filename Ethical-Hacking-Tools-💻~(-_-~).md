@@ -200,3 +200,7 @@
 # Wireless Networks
 
 + Aircrack-ng
+
+# Cryptography
+
++ HashCalc, calculating One-Way Hashes
