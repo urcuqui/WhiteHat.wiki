@@ -206,3 +206,4 @@
 + HashCalc, calculating One-Way Hashes
 + CryptoForge, it is a tool that allows us to encrypt things using strong encryption algorithms.
 + BCTextEncoder is a way for encoding and decoding text data.
++ VeraCypt is a tool that used for on-the-fly encryption (OTFE), it can create virtual encrypted disk within a file. 
