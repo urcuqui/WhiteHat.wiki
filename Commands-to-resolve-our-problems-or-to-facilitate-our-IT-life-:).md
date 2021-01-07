@@ -103,6 +103,10 @@ Generally commands... erase, move and copy files.
 `cp -a /source/. /dest/`
 `rm -r [folder]/*`
 
+Looking to privileged things in order to scale them 🙈 
+
+`find / -perm -4000 2> /dev/null | xargs ls`
+
 #### Ubuntu
 
 + Restart your password 
