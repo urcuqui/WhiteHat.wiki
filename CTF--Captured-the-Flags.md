@@ -5,6 +5,7 @@ In this Wiki I'm going to review and resolve some captured the flags from differ
 + hack-the-box
 + Hackme
 + Defcon
++ TryHackMe
 
 These are the topics that I'm going to mention:
 - [Apps script]($App-script)
@@ -59,3 +60,7 @@ An easy challenge is `FTP - authentication` which gives us a network capture, th
 + **Exercise 2**
 
 An easy challenge is `TELNET - authentication` which gives us a network capture, the idea of this is to find the password in the TELNET communication. Once you have the file you can open it with Wireshark and apply the option "Follow TCP Stream" in a TELNET package where you can find the flag. 
+
+## TryHackMe
+
+I've been exploring this platform in order to teach my classes, this is a good way of both learning and showing different aspects related to ethical hacking using some challenges, this page is very intuitive and allows anyone without or having the knowledge to face each room. This is the URL of my profile: https://tryhackme.com/p/urcuqui
