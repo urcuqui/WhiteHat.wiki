@@ -112,7 +112,11 @@
 
 ## MD5 Hash Calculator
 
-+   HashTool  (windows tool)
++ HashTool  (windows tool)
+
+## Decypher
+
++ hashid, it a useful tool to know that is the algorithm that was used to generate the hash
 
 # Malware
 
@@ -143,7 +147,7 @@
 
 + metasploit
 + hping3 
-+ High Orbit Ion Cannon (HOIC), it is a network stress and DoS/DDoS attack application that sends HTTP POST and GET requests at a computer target
++ High Orbit Ion Cannon (HOIC), is network stress and DoS/DDoS attack application that sends HTTP POST and GET requests at a computer target
 
 # Stego Analysis
 
