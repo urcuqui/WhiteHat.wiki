@@ -2,7 +2,7 @@
 
 ## Web
 
-**Footprinting
+**Footprinting**
 + sublist3r
 + Netcraft.com
 + pentest-tools.com
