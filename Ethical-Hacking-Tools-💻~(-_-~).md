@@ -2,6 +2,11 @@
 
 ## Web
 
+**Footprinting
++ sublist3r
++ Netcraft.com
++ pentest-tools.com
+
 **Directory**
 + gobuster
 
@@ -21,7 +26,7 @@
 + ID Serve,  banner grabbing windows tool
 
 **Fingerprinting**
-+ uniscanv
++ uniscan
 
 **Analysis and reports**
 + OWASP Zap
