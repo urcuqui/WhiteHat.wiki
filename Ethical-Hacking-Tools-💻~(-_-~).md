@@ -7,6 +7,7 @@
 + Netcraft.com
 + pentest-tools.com
 + Intelius, pipl, BeenVerified, Whitepages, and PeekYou are pages for people searching on social networking
++ theharvester, it is an open-source intelligence tool to perform enumeration on LinkedIn and other websites 
 
 **Directory**
 + gobuster
