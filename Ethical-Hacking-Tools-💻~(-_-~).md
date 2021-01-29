@@ -6,6 +6,7 @@
 + sublist3r
 + Netcraft.com
 + pentest-tools.com
++ Intelius, pipl, BeenVerified, Whitepages, and PeekYou are pages for people searching on social networking
 
 **Directory**
 + gobuster
