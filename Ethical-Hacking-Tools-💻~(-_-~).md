@@ -13,6 +13,7 @@
 + sherlock.py is a project to footprint social networking sites
 + telnet
 + Burb suite, Zaproxy, WhatWeb, BuiltWith, Wappalyzer
++ Web data extractor and parsehub are web spiders that are oriented to collect information on the target website
 
 **Directory**
 + gobuster
