@@ -11,6 +11,8 @@
 + Shodan
 + Censys
 + sherlock.py is a project to footprint social networking sites
++ telnet
++ Burb suite, Zaproxy, WhatWeb, BuiltWith, Wappalyzer
 
 **Directory**
 + gobuster
