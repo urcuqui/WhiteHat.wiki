@@ -15,7 +15,8 @@
 + Burb suite, Zaproxy, WhatWeb, BuiltWith, Wappalyzer
 + Web data extractor and parsehub are web spiders that are oriented to collect information on the target website
 + HTTrack Web Site Copier, and NCollector Studio allow us to download a website to a local directory
-+ Octoparse, netpeark Spider, and Link Extractor, these tools extract linked things of the target website.
++ Octoparse, netpeark Spider, and Link Extractor, these tools extract linked things from the target website
++ CeWL tool gather a list of words from the target website
 
 **Directory**
 + gobuster
