@@ -14,6 +14,7 @@
 + telnet
 + Burb suite, Zaproxy, WhatWeb, BuiltWith, Wappalyzer
 + Web data extractor and parsehub are web spiders that are oriented to collect information on the target website
++ HTTrack Web Site Copier, and NCollector Studio allow us to download a website to a local directory
 
 **Directory**
 + gobuster
