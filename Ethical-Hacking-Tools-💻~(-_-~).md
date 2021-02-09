@@ -10,6 +10,7 @@
 + theharvester, it is an open-source intelligence tool to perform enumeration on LinkedIn and other websites 
 + Shodan
 + Censys
++ sherlock.py is a project to footprint social networking sites
 
 **Directory**
 + gobuster
