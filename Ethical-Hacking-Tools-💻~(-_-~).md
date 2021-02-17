@@ -17,6 +17,7 @@
 + HTTrack Web Site Copier, and NCollector Studio allow us to download a website to a local directory
 + Octoparse, netpeark Spider, and Link Extractor, these tools extract linked things from the target website
 + CeWL tool gather a list of words from the target website
++ Foca, Metagoofil, Exiftool, and Web Data Extractor are tools for extracting metadata and hidden information
 
 **Directory**
 + gobuster
