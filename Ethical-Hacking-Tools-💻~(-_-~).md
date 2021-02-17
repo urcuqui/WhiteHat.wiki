@@ -20,6 +20,7 @@
 + Foca, Metagoofil, Exiftool, and Web Data Extractor are tools for extracting metadata and hidden information
 + WebSite-Watcher and VisualPing allowed us to detect changes or updates in a target website
 + Web-Stat, Alexa, and Monitis to collect information about the target company's website traffic (ex. total visitors, page views, among others).
++ eMailTrackerPro, Infoga, and Mailtrack are email tracking tools
 
 
 **Directory**
