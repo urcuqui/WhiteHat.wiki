@@ -21,6 +21,8 @@
 + WebSite-Watcher and VisualPing allowed us to detect changes or updates in a target website
 + Web-Stat, Alexa, and Monitis to collect information about the target company's website traffic (ex. total visitors, page views, among others).
 + eMailTrackerPro, Infoga, and Mailtrack are email tracking tools
++ DNSdumpster.com, Bluto, and Domain Dossier are pages to extract DNS information
++ dnsrecon is a tool for doing reverse DNS Lookup
 
 
 **Directory**
