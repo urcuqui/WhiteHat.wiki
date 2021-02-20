@@ -23,7 +23,7 @@
 + eMailTrackerPro, Infoga, and Mailtrack are email tracking tools
 + DNSdumpster.com, Bluto, and Domain Dossier are pages to extract DNS information
 + dnsrecon is a tool for doing reverse DNS Lookup
-+ traceroute (linux), tracert (win), tcptraceroute, path analyzer pro, VisualRoute
++ traceroute (linux), tracert (win), tcptraceroute, Path Analyzer Pro, VisualRoute, Traceroute NG, and PingPlotter
 
 **Directory**
 + gobuster
