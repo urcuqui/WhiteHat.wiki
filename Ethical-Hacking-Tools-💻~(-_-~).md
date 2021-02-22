@@ -125,6 +125,7 @@
 
 + pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
 + ophcrack, allows us to crack the hashes in order to get plain text passwords
++ CertUtil and File-Hash commands that allow us to retrieve various checksums of files
 
 ## Linux
 
