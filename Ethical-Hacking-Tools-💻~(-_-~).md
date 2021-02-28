@@ -1,6 +1,7 @@
 # Intelligence gathering
 
-**Footprinting**
+## Footprinting
+
 + sublist3r
 + Netcraft.com
 + pentest-tools.com
@@ -29,7 +30,7 @@
 + BillCipher
 + The3Inspector, Raccoon, Orb, PENTMENU
 
-# Scanning 
+## Scanning 
 
 Network scanning refers to a set of procedures used for identifying hosts, ports, and services in a network
 
