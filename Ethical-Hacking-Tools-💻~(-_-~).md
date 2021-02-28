@@ -24,6 +24,12 @@
 + DNSdumpster.com, Bluto, and Domain Dossier are pages to extract DNS information
 + dnsrecon is a tool for doing reverse DNS Lookup
 + traceroute (linux), tracert (win), tcptraceroute, Path Analyzer Pro, VisualRoute, Traceroute NG, and PingPlotter
++ Maltego
++ Recon-ng is a web reconnaissance framework
++ OSRFramework
++ Recon-Dog
++ BillCipher
++ The3Inspector, Raccoon, Orb, PENTMENU
 
 **Directory**
 + gobuster
