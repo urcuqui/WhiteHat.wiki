@@ -1,6 +1,4 @@
-# Scanning 
-
-## Web
+# Intelligence gathering
 
 **Footprinting**
 + sublist3r
@@ -30,6 +28,10 @@
 + Recon-Dog
 + BillCipher
 + The3Inspector, Raccoon, Orb, PENTMENU
+
+# Scanning 
+
+Network scanning refers to a set of procedures used for identifying hosts, ports, and services in a network
 
 **Directory**
 + gobuster
