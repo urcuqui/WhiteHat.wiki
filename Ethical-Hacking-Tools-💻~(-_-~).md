@@ -40,6 +40,19 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 **Files**
 + gobuster, `gobuster dir -uhttp://example.com -w wordlist.txt -x php,txt,html`
 
++ hping2/hping3 is a commmand line networking scanning and packet crafting tool. https://diarium.usal.es/pmgallardo/2020/10/16/hping3-syntax/  
+
+### NMAP
+
+*** Scripts
++ `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze>` ... enumerates the shares of NetBios
++ `nmap --script firewall --traceroute <objective>` ... passing a firewall and scanning an objetive
++ `nmap --script banner <objective>` ... banner grabbing
++ `nmap -sI <IP zombie> <objective>` ... zombie scanning
++ `nmap -sP <network>/<subnet> ... ping sweep
+
+
+
 
 **Wordpress Security Scanner**
 + wpscan
@@ -77,15 +90,6 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
    * Invoke-ShareFinder
    * Get-NetUser
 + mimikatz.exe, is a post-exploitation tool mainly used for dumping user credentials inside of an active directory network
-
-# NMAP
-
-## Scripts
-+ `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze>` ... enumerates the shares of NetBios
-+ `nmap --script firewall --traceroute <objective>` ... passing a firewall and scanning an objetive
-+ `nmap --script banner <objective>` ... banner grabbing
-+ `nmap -sI <IP zombie> <objective>` ... zombie scanning
-+ `nmap -sP <network>/<subnet> ... ping sweep
 
 ## Linux 
 + Bloodhound / SharpHound
