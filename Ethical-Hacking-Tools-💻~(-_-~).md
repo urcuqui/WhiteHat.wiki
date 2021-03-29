@@ -41,10 +41,7 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 + gobuster, `gobuster dir -uhttp://example.com -w wordlist.txt -x php,txt,html`
 
 + hping2/hping3 is a commmand line networking scanning and packet crafting tool. https://diarium.usal.es/pmgallardo/2020/10/16/hping3-syntax/  
-+ Unicorscan
-+ SolarWinds Port Scanner
-+ PRTG Network Monitor
-+ OmniPeek Network Protocol Analyzer
+
 
 
 ### NMAP
@@ -59,7 +56,10 @@ The nework mapper
 
 + metasploit
 + NetScanToolsPro
-
++ Unicorscan
++ SolarWinds Port Scanner
++ PRTG Network Monitor
++ OmniPeek Network Protocol Analyzer
 
 **Wordpress Security Scanner**
 + wpscan
