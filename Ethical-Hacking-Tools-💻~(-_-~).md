@@ -43,6 +43,7 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 + hping2/hping3 is a commmand line networking scanning and packet crafting tool. https://diarium.usal.es/pmgallardo/2020/10/16/hping3-syntax/  
 
 ### NMAP
+The nework mapper
 
 *** Scripts
 + `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <IP to analyze>` ... enumerates the shares of NetBios
@@ -51,7 +52,8 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 + `nmap -sI <IP zombie> <objective>` ... zombie scanning
 + `nmap -sP <network>/<subnet> ... ping sweep
 
-
++ metasploit
++ NetScanToolsPro
 
 
 **Wordpress Security Scanner**
