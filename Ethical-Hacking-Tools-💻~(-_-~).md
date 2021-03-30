@@ -32,7 +32,7 @@
 
 ## Scanning 
 
-Network scanning refers to a set of procedures used for identifying hosts, ports, and services in a network
+Network scanning refers to a set of procedures used for identifying hosts, ports, and services in a network. It is important to mention that the scanning methodologies are based on doing vertical (services) or horizontal analysis (the devices).
 
 **Directory**
 + gobuster
@@ -41,8 +41,6 @@ Network scanning refers to a set of procedures used for identifying hosts, ports
 + gobuster, `gobuster dir -uhttp://example.com -w wordlist.txt -x php,txt,html`
 
 + hping2/hping3 is a commmand line networking scanning and packet crafting tool. https://diarium.usal.es/pmgallardo/2020/10/16/hping3-syntax/  
-
-
 
 ### NMAP
 The nework mapper
@@ -60,6 +58,14 @@ The nework mapper
 + SolarWinds Port Scanner
 + PRTG Network Monitor
 + OmniPeek Network Protocol Analyzer
+
+_Ping Sweep_
++ Angry IP Scanner
++ Colasoft
++ Visual Ping Tester
++ OpUtils
+
+
 
 ### For Mobile
 + IP Scanner, for iOS scans
