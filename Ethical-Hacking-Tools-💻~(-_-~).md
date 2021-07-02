@@ -269,3 +269,13 @@ _Ping Sweep_
 + BCTextEncoder is a way for encoding and decoding text data.
 + VeraCypt is a tool that used for on-the-fly encryption (OTFE), it can create virtual encrypted disk within a file. 
 + CryptTool allows for applying cryptographic mechanisms  
+
+# Censorship Circumvention Tools
+
++ *Alkasir* is a cross-platform, open-source, and robust website censorship circumvention tool
++ *Tails* is a live operating system that a user can start on any computer using a peripheral device 
+
+# Anonymizers 
++ *Whonix* is a desktop operating system for security and privacy
++ *Psiphon* is a software that allows anyone to surft the Internet through a secure proxy
+
