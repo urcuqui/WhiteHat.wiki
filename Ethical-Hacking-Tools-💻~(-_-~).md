@@ -284,3 +284,16 @@ _Ping Sweep_
 + *Psiphon* uses VPN, SSH, and HTTP proxy technology that allow us to access open and uncensored Internet content. 
 + *OpenDoor* is an iPhone and iPad app
 
+# Network Discovery and Mapping Toool
++ *Network Topology Mapper*, from https://www.solarwinds.co
++ OpManager (https://www.manageengine.com) 
++ The Dude (https://www.mikrotik.com)
++ NetSurveyor (http://nutsaboutnets.com) 
++ NetBrain (https://www.netbraintech.com) 
++ Spiceworks Network Mapping Tool (https://www.spiceworks.com)
+
+# Network Discovery Tools for Mobile 
++ Scany, (iPhone and iPad) http://happymagenta.com 
++ Network Analyzer Source: https://play.google.com
+
+
