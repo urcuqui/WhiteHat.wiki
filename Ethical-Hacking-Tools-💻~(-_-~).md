@@ -279,3 +279,8 @@ _Ping Sweep_
 + *Whonix* is a desktop operating system for security and privacy
 + *Psiphon* is a software that allows anyone to surft the Internet through a secure proxy
 
+# Anonymizers for Mobile
++ *Orbot* is a proxy ap, it uses Tor to encrypt Internet traffic and then hides it
++ *Psiphon* uses VPN, SSH, and HTTP proxy technology that allow us to access open and uncensored Internet content. 
++ *OpenDoor* is an iPhone and iPad app
+
