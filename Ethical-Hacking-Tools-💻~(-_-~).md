@@ -108,7 +108,8 @@ _Ping Sweep_
    * Get-NetComputer -fulldata | select operatingsystem
    * Invoke-ShareFinder
    * Get-NetUser
-+ mimikatz.exe, is a post-exploitation tool mainly used for dumping user credentials inside of an active directory network
++ mimikatz.exe, is a post-exploitation tool for dumping user credentials inside of an active directory network
++ *nbstat* is a Windows utility for the local and remote computers 
 
 ## Linux 
 + Bloodhound / SharpHound
