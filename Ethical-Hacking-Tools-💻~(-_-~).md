@@ -112,6 +112,10 @@ _Ping Sweep_
 + mimikatz.exe, is a post-exploitation tool for dumping user credentials inside of an active directory network
 + *nbstat* is a Windows utility for the local and remote computers 
 
+### Enumerating User Acccounts
+
++ *PsExec* is a lightweight Telnet replacement that can execute processes on other systems. 
+
 ## Linux 
 + Bloodhound / SharpHound
 
