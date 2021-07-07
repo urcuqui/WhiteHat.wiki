@@ -101,9 +101,10 @@ _Ping Sweep_
 + SuperScan 4.1
 + Hyena
 + NetBIOS enumerator
++ nmap Scripting Engine (NSE)
 + PowerView.ps1  |-> using the last program started we can use the next commands
    + `Get-NeUser | select cn`, enumerate the users
-   * `Get-NetGroup -GroupName *admin*` domain groups of admin
+   * `Get-NetGroup -GroupName *admin*` domain groups of admins
    * https://gist.github.com/HarmJ0y/184f9822b195c52dd50c379ed3117993
    * Get-NetComputer -fulldata | select operatingsystem
    * Invoke-ShareFinder
