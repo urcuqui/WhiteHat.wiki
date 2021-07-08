@@ -125,6 +125,13 @@ _Ping Sweep_
 +  OpUtils (https://www.manageengine.com) and Network Performance Monitor (https://www.solarwinds.com).
 + *Snmpcheck*
 + *SoftPerfect Network Scanner*
++ *Network Performance Monitor* (https://www.solarwinds.com) 
++ *OpUtils* (https://www.manageengine.com) 
++ *PRTG Network Monitor* (https://www.paessler.com) 
++ *Engineer’s Toolset* (https://www.solarwinds.com)
+
+
+
 
 ## Linux 
 + Bloodhound / SharpHound
