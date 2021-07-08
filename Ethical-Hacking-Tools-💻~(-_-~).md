@@ -116,6 +116,11 @@ _Ping Sweep_
 
 + *PsExec* is a lightweight Telnet replacement that can execute processes on other systems. 
 
+### Enumerating Shared Resources
+
++ *Net view* is a command-line that displays a list of computers in a specified workgroup
+
+
 ## Linux 
 + Bloodhound / SharpHound
 
