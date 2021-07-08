@@ -120,6 +120,9 @@ _Ping Sweep_
 
 + *Net view* is a command-line that displays a list of computers in a specified workgroup
 
+### SNMP Enumeration 
+
++  OpUtils (https://www.manageengine.com) and Network Performance Monitor (https://www.solarwinds.com).
 
 ## Linux 
 + Bloodhound / SharpHound
