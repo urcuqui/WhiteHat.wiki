@@ -141,7 +141,10 @@ _Ping Sweep_
 
 # NTP and NFS Enumeration
 
-+ 
++ *ntptrace* traces a chain of NTP servers back to the primary source
++ *ntpdc* 
++ *ntpq*
++ *ntpdate*
 
 ## Linux 
 + Bloodhound / SharpHound
