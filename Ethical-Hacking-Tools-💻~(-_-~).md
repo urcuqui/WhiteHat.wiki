@@ -139,7 +139,7 @@ _Ping Sweep_
 + JXplorer http://www.jxplorer.org
 + Active Directory Explorer (AD Explorer) https://docs.microsoft.com
 
-# NTP and NFS Enumeration
+# Network Time Protocol (NTP) and Network File System (NFS) Enumeration
 
 + *ntptrace* traces a chain of NTP servers back to the primary source
 + *ntpdc* 
