@@ -133,8 +133,15 @@ _Ping Sweep_
 # Lightweight Directory Access Protocol (LDA) Protocol
 
 + *Softerra LDAP Administrator* provides tools for LDAP development, deployment, and administration of directories. 
++ LDAP Admin Tool https://www.ldapsoft.com
++ LDAP Account Manager https://www.ldap-account-manager.org
++ LDAP Search https://securityxploded.com
++ JXplorer http://www.jxplorer.org
++ Active Directory Explorer (AD Explorer) https://docs.microsoft.com
 
+# NTP and NFS Enumeration
 
++ 
 
 ## Linux 
 + Bloodhound / SharpHound
