@@ -130,6 +130,9 @@ _Ping Sweep_
 + *PRTG Network Monitor* (https://www.paessler.com) 
 + *Engineer’s Toolset* (https://www.solarwinds.com)
 
+# Lightweight Directory Access Protocol (LDA) Protocol
+
++ *Softerra LDAP Administrator* provides tools for LDAP development, deployment, and administration of directories. 
 
 
 
