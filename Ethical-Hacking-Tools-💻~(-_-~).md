@@ -139,7 +139,7 @@ _Ping Sweep_
 + JXplorer http://www.jxplorer.org
 + Active Directory Explorer (AD Explorer) https://docs.microsoft.com
 
-# Network Time Protocol (NTP) and Network File System (NFS) Enumeration
+# Network Time Protocol (NTP) Enumeration
 
 + *ntptrace* traces a chain of NTP servers back to the primary source
 + *ntpdc* 
@@ -147,6 +147,11 @@ _Ping Sweep_
 + *ntpdate*
 + *PRTG network monitor*
 + Nmap, wireshark, up-proto-scanner, and NTP Server Scanner
+
+# Network File System (NFS) Enumeration
++ RPCScan Source: https://github.com
++ SuperEnum Source: https://github.com
+
 
 ## Linux 
 + Bloodhound / SharpHound
