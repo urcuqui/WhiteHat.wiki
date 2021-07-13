@@ -145,6 +145,8 @@ _Ping Sweep_
 + *ntpdc* 
 + *ntpq*
 + *ntpdate*
++ *PRTG network monitor*
++ Nmap, wireshark, up-proto-scanner, and NTP Server Scanner
 
 ## Linux 
 + Bloodhound / SharpHound
