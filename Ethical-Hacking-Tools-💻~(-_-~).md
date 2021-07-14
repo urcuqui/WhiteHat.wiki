@@ -343,3 +343,7 @@ _Ping Sweep_
 # Simple Mail Transfer Protocol
 
 SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users. Some tools are Metasploit, Nmap, NetScanTools Pro, and smtp-user-enum to collect a list of valid users, delivery addresses, message recipients, etc.
+
+# DNS Enumeration Using Zone Transfer
+
+nslookup, dig, and DNSRecon; if DNS transfer setting is enabled on the target name server, it will provide DNS information, or else it will return an error saying it has failed or refuses the zone transfer
