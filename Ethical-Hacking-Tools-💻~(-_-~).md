@@ -340,3 +340,6 @@ _Ping Sweep_
 + Network Analyzer Source: https://play.google.com
 + PortDroid Network Analysis Source: https://play.google.com
 
+# Simple Mail Transfer Protocol
+
+SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users
