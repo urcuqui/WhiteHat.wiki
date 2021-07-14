@@ -342,4 +342,4 @@ _Ping Sweep_
 
 # Simple Mail Transfer Protocol
 
-SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users
+SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users. Some tools are Metasploit, Nmap, NetScanTools Pro, and smtp-user-enum to collect a list of valid users, delivery addresses, message recipients, etc.
