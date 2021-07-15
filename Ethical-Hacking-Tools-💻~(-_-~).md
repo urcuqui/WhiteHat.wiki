@@ -346,4 +346,12 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 # DNS Enumeration Using Zone Transfer
 
-nslookup, dig, and DNSRecon; if DNS transfer setting is enabled on the target name server, it will provide DNS information, or else it will return an error saying it has failed or refuses the zone transfer
++ nslookup, dig, and DNSRecon; if DNS transfer setting is enabled on the target name server, it will provide DNS information, or else it will return an error saying it has failed or refuses the zone transfer
+
+## DNS Cache Snooping
+
++ Attackers perform DNS cache snooping using various tools such as the dig command, DNS Snoop Dogg, and DNSRecon.
+
+## DNSSec Zone Walking
+
++  Attackers use tools, such as LDNS and DNSRecon, to exploit this vulnerability and obtain the network information of a target domain and further launch Internet-based attack
