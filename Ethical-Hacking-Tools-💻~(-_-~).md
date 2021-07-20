@@ -190,6 +190,18 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 +  Nmap, SMBMap, enum4linux, nullinux, and NetScanTool Pro
 
+## FTP and Trivial File Transfer Protocol (TFTP) Enumeration
+
++ nmap, metasploit, PortQry
+
+## IPv6 Enumeration
+
++  Enyx and IPv6 Hackit,
+
+## Border Gateway Protocol (BGP) Enumeration
+
++ Nmap and BGP Toolkit
+
 ## Linux 
 + Bloodhound / SharpHound
 
