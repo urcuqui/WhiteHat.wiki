@@ -177,10 +177,18 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 + Svmap and metasploit 
 
-Remote Procedure Call (RPC) Enumeration
+## Remote Procedure Call (RPC) Enumeration
 
 + nmap
 + NetScanTools Pro
+
+## Telnet Enumeration
+
++ nmap
+
+## Server Message Block (SMB) Enumeration
+
++  Nmap, SMBMap, enum4linux, nullinux, and NetScanTool Pro
 
 ## Linux 
 + Bloodhound / SharpHound
