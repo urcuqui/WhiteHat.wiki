@@ -152,7 +152,6 @@ _Ping Sweep_
 + RPCScan Source: https://github.com
 + SuperEnum Source: https://github.com
 
- 
 ## Simple Mail Transfer Protocol Enumeration
 
 SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users. Some tools are Metasploit, Nmap, NetScanTools Pro, and smtp-user-enum to collect a list of valid users, delivery addresses, message recipients, etc.
@@ -177,6 +176,11 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 ## VoIP Enumeration
 
 + Svmap and metasploit 
+
+Remote Procedure Call (RPC) Enumeration
+
++ nmap
++ NetScanTools Pro
 
 ## Linux 
 + Bloodhound / SharpHound
