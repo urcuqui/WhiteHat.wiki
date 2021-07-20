@@ -112,15 +112,15 @@ _Ping Sweep_
 + mimikatz.exe, is a post-exploitation tool for dumping user credentials inside of an active directory network
 + *nbstat* is a Windows utility for the local and remote computers 
 
-### Enumerating User Acccounts
+## Enumerating User Acccounts
 
 + *PsExec* is a lightweight Telnet replacement that can execute processes on other systems. 
 
-### Enumerating Shared Resources
+## Enumerating Shared Resources
 
 + *Net view* is a command-line that displays a list of computers in a specified workgroup
 
-### Simple Network Management Protocol (SNMP) Enumeration 
+## Simple Network Management Protocol (SNMP) Enumeration 
 
 +  OpUtils (https://www.manageengine.com) and Network Performance Monitor (https://www.solarwinds.com).
 + *Snmpcheck*
@@ -130,7 +130,7 @@ _Ping Sweep_
 + *PRTG Network Monitor* (https://www.paessler.com) 
 + *Engineer’s Toolset* (https://www.solarwinds.com)
 
-# Lightweight Directory Access Protocol (LDA) Protocol
+## Lightweight Directory Access Protocol (LDA) Protocol
 
 + *Softerra LDAP Administrator* provides tools for LDAP development, deployment, and administration of directories. 
 + LDAP Admin Tool https://www.ldapsoft.com
@@ -139,7 +139,7 @@ _Ping Sweep_
 + JXplorer http://www.jxplorer.org
 + Active Directory Explorer (AD Explorer) https://docs.microsoft.com
 
-# Network Time Protocol (NTP) Enumeration
+## Network Time Protocol (NTP) Enumeration
 
 + *ntptrace* traces a chain of NTP servers back to the primary source
 + *ntpdc* 
@@ -148,10 +148,35 @@ _Ping Sweep_
 + *PRTG network monitor*
 + Nmap, wireshark, up-proto-scanner, and NTP Server Scanner
 
-# Network File System (NFS) Enumeration
+## Network File System (NFS) Enumeration
 + RPCScan Source: https://github.com
 + SuperEnum Source: https://github.com
 
+ 
+## Simple Mail Transfer Protocol Enumeration
+
+SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users. Some tools are Metasploit, Nmap, NetScanTools Pro, and smtp-user-enum to collect a list of valid users, delivery addresses, message recipients, etc.
+
+## DNS Enumeration Using Zone Transfer
+
++ nslookup, dig, and DNSRecon; if DNS transfer setting is enabled on the target name server, it will provide DNS information, or else it will return an error saying it has failed or refuses the zone transfer
+
+## DNS Cache Snooping
+
++ Attackers perform DNS cache snooping using various tools such as the dig command, DNS Snoop Dogg, and DNSRecon.
+
+## DNSSec Zone Walking
+
++  Attackers use tools, such as LDNS and DNSRecon, to exploit this vulnerability and obtain the network information of a target domain and further launch Internet-based attack
+
+## IPsec Enumeration
+
++ nmap
++ ike-scan, it discovers IKE hosts and can fingerprint them using the retransmission backoff pattern
+
+## VoIP Enumeration
+
++ Svmap and metasploit 
 
 ## Linux 
 + Bloodhound / SharpHound
@@ -339,19 +364,3 @@ _Ping Sweep_
 + Scany, (iPhone and iPad) http://happymagenta.com 
 + Network Analyzer Source: https://play.google.com
 + PortDroid Network Analysis Source: https://play.google.com
-
-# Simple Mail Transfer Protocol
-
-SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid and invalid users. Some tools are Metasploit, Nmap, NetScanTools Pro, and smtp-user-enum to collect a list of valid users, delivery addresses, message recipients, etc.
-
-# DNS Enumeration Using Zone Transfer
-
-+ nslookup, dig, and DNSRecon; if DNS transfer setting is enabled on the target name server, it will provide DNS information, or else it will return an error saying it has failed or refuses the zone transfer
-
-## DNS Cache Snooping
-
-+ Attackers perform DNS cache snooping using various tools such as the dig command, DNS Snoop Dogg, and DNSRecon.
-
-## DNSSec Zone Walking
-
-+  Attackers use tools, such as LDNS and DNSRecon, to exploit this vulnerability and obtain the network information of a target domain and further launch Internet-based attack
