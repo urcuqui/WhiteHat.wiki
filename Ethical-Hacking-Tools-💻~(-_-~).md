@@ -205,6 +205,21 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 ## Linux 
 + Bloodhound / SharpHound
 
+# Resources for Vulnerability Research
+
++ Microsoft Vulnerability Research (MSVR)
++ Dark Reading
++ SecurityTracker
++ Trend Micro
++ Security Magazine
++ PenTest Magazine
++ SC Magazine
++ Exploit Database
++ SecurityFocus
++ Help Net Security
++ HackerStorm
++ Computerworld
+
 
 # Vulnerability Analysis
 + Qualys - license
