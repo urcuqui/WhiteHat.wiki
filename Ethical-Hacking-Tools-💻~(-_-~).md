@@ -226,6 +226,11 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Nessus - license
 + Nikto, it is an open-source web server scanner
 + GFI Languard
++ OpenVAS
++ Qualys FreeScan 
++ Acunetix Web Vulnerability Scanner 
++ ManageEngine Vulnerability Manager Plus
++ Microsoft Baseline Security Analyzer (MBSA) 
 
 # Malware
 
