@@ -225,6 +225,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Qualys - license
 + Nessus - license
 + Nikto, it is an open-source web server scanner
++ GFI Languard
 
 # Malware
 
