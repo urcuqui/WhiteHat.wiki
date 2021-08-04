@@ -232,6 +232,11 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + ManageEngine Vulnerability Manager Plus
 + Microsoft Baseline Security Analyzer (MBSA) 
 
+# Vulnerability Assessment Tools for Mobile
+
++ Vulners Scanner
++ Security Metrics Mobile
+
 # Malware
 
 ## Virus
