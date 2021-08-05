@@ -282,6 +282,15 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + John 
 + hydra
 
+## Online Tools to Search Default Passwords
++ https://www.fortypoundhead.com 
++ https://cirt.net
++ http://www.defaultpassword.us
++ http://defaultpasswords.in
++ https://www.routerpasswords.com
++ https://default-password.info
+
+
 # Cryptography
 
 ## MD5 Hash Calculator
