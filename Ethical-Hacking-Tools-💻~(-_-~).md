@@ -294,6 +294,15 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + https://www.routerpasswords.com
 + https://default-password.info
 
+## Password Recovery Tools
+
++ Password Recovery Toolkit https://accessdata.com
++ Passware Kit Forensic https://www.passware.com
++ hashcat https://hashcat.net
++ Windows Password Recovery Tool https://www.windowspasswordsrecovery.com
++ PCUnlocker https://www.top-password.com
+
+
 
 # Cryptography
 
