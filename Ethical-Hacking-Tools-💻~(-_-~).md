@@ -273,8 +273,9 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 ## Windows
 
-+ pwdump7, it is a good tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
-+ ophcrack, allows us to crack the hashes in order to get plain text passwords
++ pwdump7, it is a useful tool to get the password hashes from a Security Account Manager (SAM) // we need administrator privileges
++ L0phtCrack, is a tool designed to audit passwords and recover applications
++ ophcrack is a Windows password cracker based on rainbow tables. It comes with a Graphical User Interface and runs on multiple platforms
 + CertUtil and File-Hash commands that allow us to retrieve various checksums of files
 + Mimikatz (https://github.com) 
 + Powershell Empire (https://github.com) 
