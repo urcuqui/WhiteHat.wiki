@@ -310,7 +310,9 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Windows Password Recovery Tool https://www.windowspasswordsrecovery.com
 + PCUnlocker https://www.top-password.com
 
-
+## Tools to Detect LLMNR/NBT-NS Poisoning
++ Vindicate
++ got-responded
 
 # Cryptography
 
