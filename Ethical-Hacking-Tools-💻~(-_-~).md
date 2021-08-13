@@ -295,6 +295,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + hydra
 
 ## Online Tools to Search Default Passwords
+
 + https://www.fortypoundhead.com 
 + https://cirt.net
 + http://www.defaultpassword.us
@@ -311,8 +312,17 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + PCUnlocker https://www.top-password.com
 
 ## Tools to Detect LLMNR/NBT-NS Poisoning
+
 + Vindicate
 + got-responded
+
+## Buffer Overflow Detection Tools
+
++ OllyDbg
++ Flawfinder (https://dwheeler.com) 
++ Kiuwan (https://www.kiuwan.com) 
++ Splint (https://github.com) 
++ BOVSTT (https://github.com)
 
 # Cryptography
 
