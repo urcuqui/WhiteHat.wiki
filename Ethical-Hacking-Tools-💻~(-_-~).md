@@ -326,8 +326,15 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 # Privilege Escalation
 
++ Using Spectre and Meltdown vulnerabilities; these are vulnerabilities found in the design of modern processor chips.
+ - Explote speculative exsecution to read restricted data 
+
 ## Using DLL Hijacking
 + Roober and PowerSploit
+
+## Using Dylib Hijacking
++ Dylib Hijack Scanner and DylibHijack, for OS X
+
 
 # Cryptography
 
