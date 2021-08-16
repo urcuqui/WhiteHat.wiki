@@ -329,6 +329,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Using Spectre and Meltdown vulnerabilities; these are vulnerabilities found in the design of modern processor chips.
   - Spectre, explote speculative execution to read restricted data. Get information 
   - Meltdown, access out-of-bounds memoryu by exploiting CPU optimization mechanisms such as speculative execution. Escalate privileges
++ Using Named Pipe Impersonation through Metasploit
 
 ## Using DLL Hijacking
 + Roober and PowerSploit
