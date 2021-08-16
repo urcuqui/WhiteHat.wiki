@@ -324,6 +324,11 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Splint (https://github.com) 
 + BOVSTT (https://github.com)
 
+# Privilege Escalation
+
+## Using DLL Hijacking
++ Roober and PowerSploit
+
 # Cryptography
 
 ## MD5 Hash Calculator
