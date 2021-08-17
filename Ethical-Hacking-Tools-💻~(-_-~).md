@@ -354,6 +354,15 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 + InSpectre, Spectre & Meltdown Checker, INTEL-SA-00075 Detection and Mitigation Tool, etc
 
+## Tools for Executing Apps
+
++ RemoteExec https://www.isdecisions.com
++ Pupy https://github.com
++ PDQ Deploy https://www.pdq.com
++ Dameware Remote Support https://www.dameware.com
++ ManageEngine Desktop Central https://www.manageengine.com
++ PsExec https://docs.microsoft.com
+
 
 # Cryptography
 
