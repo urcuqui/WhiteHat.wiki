@@ -343,8 +343,12 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Roober and PowerSploit
 
 ## Using Dylib Hijacking
+
 + Dylib Hijack Scanner and DylibHijack, for OS X
 
+## Tools for Defending Against DLL and Dylib Hijacking
+
++ Dependency Walker, DLL Hijack Audit Kit, and DLLSpy
 
 # Cryptography
 
