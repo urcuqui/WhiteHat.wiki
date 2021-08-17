@@ -350,6 +350,11 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 + Dependency Walker, DLL Hijack Audit Kit, and DLLSpy
 
+## Tools for Detecting Spectre and Meltdown Vulnerabilities 
+
++ InSpectre, Spectre & Meltdown Checker, INTEL-SA-00075 Detection and Mitigation Tool, etc
+
+
 # Cryptography
 
 ## MD5 Hash Calculator
