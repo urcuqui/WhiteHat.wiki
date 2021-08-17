@@ -332,10 +332,12 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 + Using Named Pipe Impersonation through Metasploit
 + Find SUID
-
 `find / -perm -u=s -type f 2>/dev/null`
 + Find GUID 
 `find / -perm -g=s -type f 2>/dev/null`
++ BeRoot, it checks common misconfigurations
++ linpostexp, it obtains detailed information on the kernel
++ Windows Exploit Suggester
 
 ## Using DLL Hijacking
 + Roober and PowerSploit
