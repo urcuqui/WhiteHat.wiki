@@ -68,7 +68,7 @@ I've been exploring this platform to teach my classes, this is an effective way 
 ## Other
 
 The following are some Linux system files that have sensitive information.
-
+```
 /etc/issue
 /etc/passwd
 /etc/shadow
@@ -80,3 +80,4 @@ The following are some Linux system files that have sensitive information.
 /proc/self/environ
 /proc/version
 /proc/cmdline
+```
