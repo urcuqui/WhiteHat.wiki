@@ -63,4 +63,20 @@ An easy challenge is `TELNET - authentication` which gives us a network capture,
 
 ## TryHackMe
 
-I've been exploring this platform in order to teach my classes, this is a good way of both learning and showing different aspects related to ethical hacking using some challenges, this page is very intuitive and allows anyone without or having the knowledge to face each room. This is the URL of my profile: https://tryhackme.com/p/urcuqui
+I've been exploring this platform to teach my classes, this is an effective way of both learning and showing various aspects related to ethical hacking using some challenges, this page is very intuitive and allows anyone without or having the knowledge to face each room. This is the URL of my profile: https://tryhackme.com/p/urcuqui
+
+## Other
+
+The following are some Linux system files that have sensitive information.
+
+/etc/issue
+/etc/passwd
+/etc/shadow
+/etc/group
+/etc/hosts
+/etc/motd
+/etc/mysql/my.cnf
+/proc/[0-9]*/fd/[0-9]*   (first number is the PID, second is the filedescriptor)
+/proc/self/environ
+/proc/version
+/proc/cmdline
