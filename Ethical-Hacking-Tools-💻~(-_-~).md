@@ -496,3 +496,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Scany, (iPhone and iPad) http://happymagenta.com 
 + Network Analyzer Source: https://play.google.com
 + PortDroid Network Analysis Source: https://play.google.com
+
+# Yara
+
++ LOKI is a free open source IOC (Indicator of Compromise) scanner created/written by Florian Roth.
