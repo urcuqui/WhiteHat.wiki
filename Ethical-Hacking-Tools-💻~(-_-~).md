@@ -501,3 +501,4 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 + LOKI is a free open source IOC (Indicator of Compromise) scanner created/written by Florian Roth.
 + THOR Lite is Florian's newest multi-platform IOC AND YARA scanner. 
++ FENRIR
