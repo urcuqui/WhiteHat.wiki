@@ -503,3 +503,4 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + THOR Lite is Florian's newest multi-platform IOC AND YARA scanner. 
 + FENRIR
 + YAYA was created by the EFF (Electronic Frontier Foundation) and released in September 2020. 
++ Valhalla (a web solution) https://www.nextron-systems.com/valhalla/
