@@ -23,3 +23,7 @@ There are some tools that allow us to study the behavior of some processes with 
 +  `strings ZoomIt.exe | findstr /i .pdb`
 
 There are other tools that can be searched at [Link](https://docs.microsoft.com/en-us/sysinternals/downloads/misc-utilities)
+
+**References**
+
++ Part of the information was taken and based on https://tryhackme.com/room/btsysinternalssg
