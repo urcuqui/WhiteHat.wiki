@@ -7,3 +7,4 @@ There are some tools that allow us to study the behavior of some processes with 
 + **Streams**, Alternate Data Streams (ADS) is a file attribute specific to Windows NTFS (New Technology File System)
 + **SDelete**, it allows you to delete one or more files
 + **resmon** is a command that is used to call the Resource Monitor.
++ **tcpview**
