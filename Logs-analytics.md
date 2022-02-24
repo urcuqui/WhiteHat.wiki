@@ -8,3 +8,7 @@ There are 3 main ways of accessing event logs within a Windows system
   + `Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-PowerShell/Operational'; ID=4104} | Select-Object -Property Message | Select-String -Pattern 'SecureString'` 
 
 Some documentation of Event Viewer can be found [here](https://docs.microsoft.com/en-us/windows/win32/eventlog/event-types)
+
+We can use tools that are available for filtering events, these are:
+
++ **XPath** queries can be used using wevtutil.exe or Get-WinEvent
