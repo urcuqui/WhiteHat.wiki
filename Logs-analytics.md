@@ -38,3 +38,13 @@ Events within Sysmon are stored in Applications and Services `Logs/Microsoft/Win
 Command used to start sysmon `Sysmon.exe -accepteula -i sysmonconfig-export.xml`
 
 The event log is located under `Applications and Services Logs/Microsoft/Windows/Sysmon/Operational`
+
+## OSquery
+
+It is an open-source tool developed by Meta. We can query an endpoint using SQL sintax. 
+
+`osqueryi` 
+
++ To list all the available tables that can be queried, use the `.tables`
++ Tables are associated with processes, you can use `.tables process`
++ .schema processes prints the columns and their types of a table
