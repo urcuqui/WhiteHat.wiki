@@ -14,6 +14,12 @@ We can use tools that are available for filtering events, these are:
 + **XPath** queries can be used using wevtutil.exe or Get-WinEvent
   + `Get-WinEvent -LogName Application -FilterXPath '*/System/Provider[@Name="WLMS"] and */System/TimeCreated[@SystemTime="2020-12-15T01:09:08.940277500Z"]'`
 
++ Filter by Event ID: `*/System/EventID=<ID>`
+
++ Filter by XML Attribute/Name: `*/EventData/Data[@Name="<XML Attribute/Name>"]`
+
++ Filter by Event Data: `*/EventData/Data=<Data>`
+
 These are some useful tools to know the IDs in use. 
 + [Windows Logging Cheat Sheet](https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/580595db9f745688bc7477f6/1476761074992/Windows+Logging+Cheat+Sheet_ver_Oct_2016.pdf)
 + [Spotting the Adversary with Windows Event Log Monitoring](https://apps.nsa.gov/iaarchive/library/reports/spotting-the-adversary-with-windows-event-log-monitoring.cfm)
