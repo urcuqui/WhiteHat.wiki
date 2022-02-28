@@ -1,4 +1,4 @@
-There are 3 main ways of accessing event logs within a Windows system
+There are three main ways of accessing event logs within a Windows system
 
 + Event Viewer (GUI-based application)
 + Wevtutil.exe (command-line tool) -> "enables you to retrieve information about event logs and publishers. You can also use this command to install and uninstall event manifests, to run queries, and to export, archive, and clear logs."
@@ -13,6 +13,7 @@ We can use tools that are available for filtering events, these are:
 
 + **XPath** queries can be used using wevtutil.exe or Get-WinEvent
   + `Get-WinEvent -LogName Application -FilterXPath '*/System/Provider[@Name="WLMS"] and */System/TimeCreated[@SystemTime="2020-12-15T01:09:08.940277500Z"]'`
++ `Get-WinEvent -Path <Path to Log> -FilterXPath '*/System/EventID=3 and */EventData/Data[@Name="DestinationPort"] and */EventData/Data=4444'`
 
 + Filter by Event ID: `*/System/EventID=<ID>`
 
