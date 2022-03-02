@@ -48,3 +48,8 @@ It is an open-source tool developed by Meta. We can query an endpoint using SQL 
 + To list all the available tables that can be queried, use the `.tables`
 + Tables are associated with processes, you can use `.tables process`
 + .schema processes prints the columns and their types of a table
+
+## Kolide Fleet
+
+Another open-source Osquery Fleet Manager is [Kolide Fleet](https://github.com/kolide/fleet), this tool allows us to query multiple endpoints.  
+
