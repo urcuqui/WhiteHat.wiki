@@ -53,3 +53,7 @@ It is an open-source tool developed by Meta. We can query an endpoint using SQL 
 
 Another open-source Osquery Fleet Manager is [Kolide Fleet](https://github.com/kolide/fleet), this tool allows us to query multiple endpoints.  
 
+Osquery extensions:
++ https://github.com/trailofbits/osquery-extensions
++ https://github.com/polylogyx/osq-ext-bin
+
