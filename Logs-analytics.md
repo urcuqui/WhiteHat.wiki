@@ -69,4 +69,4 @@ Sigma is an effective way to share rules between SIEMs, some of them are:
 + ArcSight
 + QRadar
 
-The rules are written in YAML. 
+The rules are written in YAML. There are some online tools [Uncoder.io](https://socprime.com/leadership/florian-roth/)]
