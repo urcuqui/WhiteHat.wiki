@@ -57,3 +57,16 @@ Osquery extensions:
 + https://github.com/trailofbits/osquery-extensions
 + https://github.com/polylogyx/osq-ext-bin
 
+## Sigma
+
+As per the GitHub repo, "Sigma is a generic and open signature format that allows you to describe relevant log events in a straightforward manner. The rule format is very flexible, easy to write, and applicable to any type of log file. The main purpose of this project is to provide a structured form in which researchers or analysts can describe their once developed detection methods and make them shareable with others." 
+
+Sigma is an effective way to share rules between SIEMs, some of them are:
+
++ Splunk
++ Microsoft Defender Advanced Threat Protection
++ Azure Sentinel
++ ArcSight
++ QRadar
+
+The rules are written in YAML. 
