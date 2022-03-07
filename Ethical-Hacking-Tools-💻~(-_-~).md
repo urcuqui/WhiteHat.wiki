@@ -499,8 +499,12 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 # Yara
 
-+ LOKI is a free open source IOC (Indicator of Compromise) scanner created/written by Florian Roth.
++ LOKI is a free open-source IOC (Indicator of Compromise) scanner created/written by Florian Roth.
 + THOR Lite is Florian's newest multi-platform IOC AND YARA scanner. 
 + FENRIR
 + YAYA was created by the EFF (Electronic Frontier Foundation) and released in September 2020. 
 + Valhalla (a web solution) https://www.nextron-systems.com/valhalla/
+
+# Other tools
+
++ Impacket is a set of tools that will give us to apply [Github](https://github.com/SecureAuthCorp/impacket.git)
