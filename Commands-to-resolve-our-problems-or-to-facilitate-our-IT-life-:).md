@@ -119,6 +119,12 @@ Next, use the next command to restart the password according to the user.
 ```
 passwd username_here
 ```
+
+Take the DNS domain name and add it to /etc/hosts
+```
+echo IP spookysec.local >> /etc/hosts
+```
+
 ## Windows
 
 ### How kill a process running in windows 
