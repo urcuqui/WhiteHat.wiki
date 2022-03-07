@@ -19,4 +19,12 @@ Here's a quick sampling of the memory capture process/file containing a memory i
 
 ## volatility
 
-
++ `./volatility_2.6_lin64_standalone -f 'file' imageinf`
++ `./volatility_2.6_lin64_standalone -f 'file' --profile=WinXPSP2x86`
+  + pslist
+  + psxview
+  + netscan
+  + ldrmodules
+  + malfind 
+  + apihooks
+  + dlllist
