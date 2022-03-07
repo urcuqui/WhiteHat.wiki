@@ -282,6 +282,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + DSInternals PowerShell (https://github.com) 
 + Ntdsxtract (https://github.com)
 + Kebrute is a tool to brute force discovery users, password, and even password spray from Kerberos (the authentication service from Active Directory)
++ Rubeus is a powerful tool for attacking Kerberos
 
 *LLMNR/NBT-NS Spoofing Tool*
 + Responder
