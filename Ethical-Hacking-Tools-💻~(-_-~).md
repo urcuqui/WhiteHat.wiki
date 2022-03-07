@@ -285,6 +285,7 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Rubeus is a powerful tool for attacking Kerberos
   + `Rubeus.exe harvest /interval:30` this command harvests for TGTs every 30 seconds
   + `Rubeus.exe brute /password:Password1 /noticket` sprays password 
+  + `Rubeus.exe kerberoast` Kerberoasting 
 
 *LLMNR/NBT-NS Spoofing Tool*
 + Responder
