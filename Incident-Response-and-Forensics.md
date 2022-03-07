@@ -16,3 +16,7 @@ Here's a quick sampling of the memory capture process/file containing a memory i
 * Hyper-V - .bin file
 * Parallels - .mem file
 * VirtualBox - .sav file *This is only a partial memory file. You'll need to dump memory like a normal bare-metal system for this hypervisor
+
+## volatility
+
+
