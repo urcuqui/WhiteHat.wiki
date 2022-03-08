@@ -28,3 +28,13 @@ Here's a quick sampling of the memory capture process/file containing a memory i
   + malfind 
   + apihooks
   + dlllist
+
+## Redline
+
+It is a tool from FireEye that allows us to analyze the memory of a Windows, Linux, or MacOS endpoint. Some of the things that we can do are:
+* Collect registry data (Windows hosts only)
+* Collect running processes
+* Collect memory images (before Windows 10)
+* Collect Browser History
+* Look for suspicious strings
+
