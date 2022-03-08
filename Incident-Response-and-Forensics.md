@@ -38,3 +38,4 @@ It is a tool from FireEye that allows us to analyze the memory of a Windows, Lin
 * Collect Browser History
 * Look for suspicious strings
 
+[IoC editor](https://www.fireeye.com/content/dam/fireeye-www/services/freeware/ug-ioc-editor.pdf)
