@@ -8,6 +8,12 @@
 * PEview
 * ResourceHacker
 
+# RemNux
+
++ peepdf
++ vmonkey
++ UPX
+
 ## Disassembly
 
 * IDA Freeware
