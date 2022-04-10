@@ -255,6 +255,9 @@ These are the commands that allow us to share a file using an apache server
 
 `python -m http.server <port>`
 
+The next is a way to create a netcat shell using Python
+`python -c 'import pty;pty.spawn("/bin/bash")'`
+
 # Powershell
 
 `Get-FileHash -Algorithm MD5 file.txt`
