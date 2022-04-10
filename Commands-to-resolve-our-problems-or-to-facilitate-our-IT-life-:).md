@@ -80,7 +80,10 @@ The next command allows us to find the path of a specific file name
 ```
 find -name "file name"
 ```
-
+It turns off our own terminal echo, next it foregrounds the shell, thus completing the process.
+```
+stty raw -echo; fg
+```
 ### Configure a IP to out Internet
 The idea is to configure the next "interfaces" with the parameters to out internet 
 ```
