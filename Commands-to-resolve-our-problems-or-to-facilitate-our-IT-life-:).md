@@ -32,6 +32,18 @@ uname -a
 cat /etc/issue
 ```
 
+get information about the process in an endpoint
+```
+ps
+ps -A
+ps axjf
+```
+
+getting variables information
+
+```
+env
+```
 get the current state of some variables of the system like CPU and RAM
 ```
 top
