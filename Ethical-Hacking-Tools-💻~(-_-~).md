@@ -203,6 +203,12 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 + Nmap and BGP Toolkit
 
 ## Linux 
+
+* LinPeas: https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite/tree/master/linPEAS
+* LinEnum: https://github.com/rebootuser/LinEnum
+* LES (Linux Exploit Suggester): https://github.com/mzet-/linux-exploit-suggester
+* Linux Smart Enumeration: https://github.com/diego-treitos/linux-smart-enumeration
+* Linux Priv Checker: https://github.com/linted/linuxprivchecker
 + Bloodhound / SharpHound
 
 # Resources for Vulnerability Research
@@ -295,15 +301,8 @@ SMTP servers respond differently to VRFY, EXPN, and RCPT TO commands for valid a
 
 ## Linux
 
-* LinPeas: https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite/tree/master/linPEAS
-* LinEnum: https://github.com/rebootuser/LinEnum
-* LES (Linux Exploit Suggester): https://github.com/mzet-/linux-exploit-suggester
-* Linux Smart Enumeration: https://github.com/diego-treitos/linux-smart-enumeration
-* Linux Priv Checker: https://github.com/linted/linuxprivchecker
 + John 
 + hydra
-
-
 
 ## Online Tools to Search Default Passwords
 
