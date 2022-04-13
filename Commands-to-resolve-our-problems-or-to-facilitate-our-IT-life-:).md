@@ -18,6 +18,19 @@
 
 ### how to get information about the system
 
+the next command allows us to see which network routes exist
+
+```
+ip route
+```
+
+getting more information about the network, connections from the endpoint
+```
+netstat -a: shows all listening ports and established connections.
+netstat -at or netstat -au can also be used to list TCP or UDP protocols respectively.
+netstat -l: list ports in “listening” mode. These ports are open and ready to accept incoming connections. This can be used with the “t” option to list TCP ports
+```
+
 the next commands get the information about the SO 
 ```
 cat /proc/version
