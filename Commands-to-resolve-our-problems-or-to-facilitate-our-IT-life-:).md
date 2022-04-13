@@ -189,6 +189,14 @@ This displays the status of the firewall
 This turns off firewall state for all the profiles
 `netsh advfirewall set allprofiles state off`
 
+Create a new user
+
+`New-LocalUser -Name "Mr.robot" -Description "Description of your new account." -NoPassword`
+
+Assign the new user to the administrator group
+
+`Add-LocalGroupMember -Group "Administrators" -Member "Mr.robot"`
+
 ## GitHub
 
 How know the list of repository associated to the .git.
