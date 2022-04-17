@@ -76,6 +76,11 @@ the next command will list files that have SUID and SGID
 find / -type f -perm -04000 -ls 2>/dev/null
 ```
 
+We can use the getcap tool to list enabled capabilities.
+```
+getcap -r / 2>/dev/null
+```
+
 getting variables information
 
 ```
