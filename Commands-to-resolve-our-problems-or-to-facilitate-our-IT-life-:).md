@@ -70,6 +70,11 @@ find / -cmin -60: find files changed within the last hour (60 minutes)
 find / -amin -60: find files accessed within the last hour (60 minutes)
 find / -size 50M: find files with a 50 MB size
 ```
+the next command will list files that have SUID and SGID 
+
+```
+find / -type f -perm -04000 -ls 2>/dev/null
+```
 
 getting variables information
 
