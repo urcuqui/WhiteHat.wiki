@@ -55,6 +55,8 @@ ps -A
 ps axjf
 ```
 
+Any user can read the file keeping system-wide cron jobs under `/etc/crontab`
+
 find command 
 
 ```
