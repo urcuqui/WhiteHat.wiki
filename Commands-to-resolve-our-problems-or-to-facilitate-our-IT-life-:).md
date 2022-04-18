@@ -253,6 +253,40 @@ Assign the new user to the administrator group
 
 `Add-LocalGroupMember -Group "Administrators" -Member "Mr.robot"`
 
+
+Current user’s privileges: `whoami /priv`
+
+List users: `net users`
+
+List details of a user: `net user username` (e.g. net user Administrator)
+
+Other users logged in simultaneously: `qwinsta` (the query session command can be used the same way) 
+
+User groups defined on the system: `net localgroup`
+
+List members of a specific group: `net localgroup groupname` (e.g. net localgroup Administrators)
+
+Collecting system information `systeminfo | findstr /B /C:"OS Name" /C:"OS Version"`
+
+`hostname`
+
+Searching files `findstr /si password *.txt`
+
++ findstr: Searches for patterns of text in files.
++ /si: Searches the current directory and all subdirectories (s), ignores upper case / lower case differences (i)
++ password: The command will search for the string “password” in files
++ *.txt: The search will cover files that have a .txt extension
+
+Patch level `wmic qfe get Caption,Description,HotFixID,InstalledOn`
+
+Scheduled Tasks `schtasks /query /fo LIST /v`
+
+Network connections `netstat -ano`
+
+Drivers `driverquery`
+
+Antivirus searching `sc query windefend` for windows defender and `sc queryex type=service`
+
 ## GitHub
 
 How know the list of repository associated to the .git.
